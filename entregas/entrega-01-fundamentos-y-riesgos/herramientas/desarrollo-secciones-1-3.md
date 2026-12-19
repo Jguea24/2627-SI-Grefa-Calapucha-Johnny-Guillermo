@@ -52,7 +52,7 @@ Criterios de selección ⚪:
 | **Nombre** | Gobernación de Napo (caso de estudio institucional). Nombre oficial: Gobernación de la Provincia de Napo 🟢 (GPN, 2026c). |
 | **Actividad principal** | Entidad pública de la Función Ejecutiva 🟢 (GPN, 2026b) cuya misión es "direccionar y orientar la política del Gobierno Nacional en la provincia", junto con los planes del Ministerio de Gobierno, "para el fortalecimiento de la gobernabilidad y la seguridad interna" 🟢 (GPN, s. f.-d). Preside el Gabinete Provincial, el Comité Provincial de Seguridad Ciudadana y el Comité de Operaciones de Emergencias provincial 🟢 (GPN, s. f.-b). |
 | **Número aproximado de usuarios** | *Internos:* 65 servidores públicos en 2025 🟢 (GPN, 2026c); se estiman unas 65 cuentas de usuario en los sistemas institucionales (ACT-12) ⚪ (estimación). *Externos:* la ciudadanía de los 5 cantones y 20 parroquias rurales de la provincia 🟢 (GPN, 2026b). En 2025 la institución atendió 496 demandas ciudadanas, a 7.517 familias a través del Registro Social y a más de 10.530 personas en 38 brigadas sociales; emitió 1.109 permisos anuales de funcionamiento, autorizó 262 eventos públicos, supervisó 16.431 locales y otorgó 166 medidas administrativas de protección 🟢 (GPN, 2026c). |
-| **Áreas o departamentos** | Según el organigrama publicado 🟢 (GPN, s. f.-c): Despacho de la Gobernación; procesos adjetivos: Asesoría Jurídica, Administración del Talento Humano, Planificación y Gestión Estratégica, Administrativa Financiera, Comunicación Social y Tecnologías de la Información; procesos sustantivos: Jefaturas Políticas, Tenencias Políticas, Intendencia General de Policía, Subintendencia General de Policía y Comisarías Nacionales de Policía. El distributivo de personal contempla puestos para 5 jefaturas políticas, 20 tenencias políticas y 5 comisarías nacionales 🟢 (GPN, 2026a). |
+| **Áreas o departamentos** | Según el organigrama publicado 🟢 (GPN, s. f.-c): Despacho de la Gobernación; procesos adjetivos: Asesoría Jurídica, Administración del Talento Humano, Planificación y Gestión Estratégica, Administrativa Financiera, Comunicación Social y Tecnologías de la Información; procesos sustantivos: Jefaturas Políticas, Tenencias Políticas, Intendencia General de Policía, Subintendencia General de Policía y Comisarías Nacionales de Policía. El distributivo de personal contempla puestos para 5 jefaturas políticas, 20 tenencias políticas y 5 comisarías nacionales 🟢 (GPN, 2026a). Las unidades coinciden con la estructura de las gobernaciones del artículo 11 del Acuerdo Ministerial Nro. 155 🟢 (Ministerio de Gobierno [MDG], 2024). |
 | **Servicios tecnológicos utilizados** | Portal web institucional (ACT-09) con transparencia, rendición de cuentas y noticias 🟢 (GPN, s. f.-a). Correo electrónico con dominio institucional (ACT-25) 🟢 (GPN, 2026d), cuya plataforma no es pública y se asume en la nube 🟣. Enlaces a servicios electrónicos del Estado (ACT-11), como gestión documental (Quipux), firma electrónica y compras públicas 🟢 (GPN, s. f.-a). Ofimática, directorio de usuarios (ACT-12), carpetas compartidas (ACT-04) y mensajería 🟣. |
 | **Sistemas de información principales** | SITMINT (ACT-10), sistema del Ministerio de Gobierno con el que se recaudaron USD 49.390,34 en 2025 por permisos, rifas, arriendos y sellos de clausura 🟢 (GPN, 2026c). Plataformas del Estado (ACT-11): gestión documental gubernamental, enlazada desde el portal 🟢, que se asume en uso para oficios y memorandos ⚪; Registro Social, a través del cual se atendió a 7.517 familias 🟢 (GPN, 2026c), con uso supuesto de su plataforma informática ⚪; y contratación pública, con 91 procesos por USD 48.082,51 en 2025 🟢 (GPN, 2026c). Sistema local de registro de atenciones ciudadanas y medidas de protección (ACT-05 y ACT-07) 🟣. |
 | **Conectividad interna y externa** | 🟣 Réplica: red LAN cableada (ACT-20) en la sede de Tena (ubicación 🟢, GPN, s. f.-a), Wi-Fi institucional y de invitados (ACT-21) y enlace de internet de fibra con un proveedor local, protegido por un firewall perimetral (ACT-22). Las oficinas territoriales usan internet comercial o móvil (ACT-23) y acceden a las plataformas del Estado por HTTPS, sin VPN hacia la sede. |
@@ -322,7 +322,7 @@ CIS Controls v8 contiene 18 controles y 153 salvaguardas, repartidas en tres gru
 
 **Buenas prácticas de gestión de riesgos.** La norma ISO/IEC 27005:2022 orienta el proceso: establecer el contexto, identificar los riesgos con un enfoque basado en activos o en eventos, analizarlos según su probabilidad y sus consecuencias, evaluarlos frente a criterios de aceptación, tratarlos y darles seguimiento. Las opciones de tratamiento son modificar (mitigar), retener (aceptar), evitar o compartir el riesgo (ISO & IEC, 2022a). Este trabajo aplica el enfoque basado en activos: del inventario (1.3) se derivan las amenazas (3.1) y la matriz de riesgos (3.3) ⚪.
 
-**Marco nacional y políticas internas.** En Ecuador, el Esquema Gubernamental de Seguridad de la Información (EGSI) fue expedido por el MINTEL mediante el Acuerdo Ministerial MINTEL-MINTEL-2024-0003 como el mecanismo para implementar el sistema de gestión de seguridad de la información en el sector público, y es de implementación obligatoria para las entidades, organismos e instituciones públicas (MINTEL, 2024, arts. 1 y 2). Por su parte, la LOPDP (2021) regula el tratamiento de datos personales, incluidos los datos sensibles, y prevé la figura del delegado de protección de datos personales. Sobre ese marco se propone el siguiente conjunto mínimo de políticas internas ⚪:
+**Marco nacional y políticas internas.** En Ecuador, el Esquema Gubernamental de Seguridad de la Información (EGSI) fue expedido por el MINTEL mediante el Acuerdo Ministerial MINTEL-MINTEL-2024-0003 como el mecanismo para implementar el sistema de gestión de seguridad de la información en el sector público, y es de implementación obligatoria para las entidades, organismos e instituciones públicas (MINTEL, 2024, arts. 1 y 2). El anexo lo identifica como versión 3.0, basada en las normas NTE INEN ISO/IEC 27001 (sistema de gestión), 27005 junto con la metodología MAGERIT (riesgos) y 27002 (controles) (MINTEL, 2024). El Acuerdo MINTEL-MINTEL-2026-0008 reformó después el artículo 8, sobre el oficial de seguridad de la información, y sustituyó los anexos (MINTEL, 2026). Por su parte, la LOPDP (2021) regula el tratamiento de datos personales, incluidos los datos sensibles, y prevé la figura del delegado de protección de datos personales. Sobre ese marco se propone el siguiente conjunto mínimo de políticas internas ⚪:
 
 | Política propuesta ⚪ | Contenido mínimo | Activos que protege |
 |---|---|---|
@@ -477,7 +477,7 @@ Las vulnerabilidades son supuestas para la réplica 🟣, salvo donde se indica 
 | R18 | ACT-18 Expedientes del personal | Acceso no autorizado a datos del personal | Carpetas compartidas sin control por rol (G24). | 2 | 3 | 6 | Moderado | Mitigar (M04, M10): control de acceso por rol y registro de accesos. | 1–3 meses | Activo 🟢🟣 (GPN, 2026c; G12); vulnerabilidad 🟣 (G24); P e I ⚪ |
 | R19 | ACT-03 Impresoras y escáneres | Falla del equipo | Equipos sin contrato de mantenimiento (G27). | 2 | 1 | 2 | Bajo | Aceptar: mantenimiento preventivo y reposición cuando falle. | Revisión anual | Activo 🟣 (G03); vulnerabilidad 🟣 (G27); P e I ⚪ |
 
-**Justificación de las estimaciones de los seis riesgos de mayor prioridad ⚪.** Las estimaciones combinan el panorama de amenazas (ENISA, 2024; Verizon, 2025) con los datos públicos del caso. No se basan en estadísticas de incidentes de la institución, que no son públicas.
+**Justificación de las estimaciones de los 19 riesgos ⚪.** Las estimaciones combinan el panorama de amenazas (ENISA, 2024; Verizon, 2025) con los datos públicos del caso. No se basan en estadísticas de incidentes de la institución, que no son públicas.
 
 <!-- tabla:A3.3-justificacion-pi -->
 | Riesgo | P | Por qué esa probabilidad ⚪ | I | Por qué ese impacto ⚪ |
@@ -488,6 +488,19 @@ Las vulnerabilidades son supuestas para la réplica 🟣, salvo donde se indica 
 | R04 | 3 | La falla de código es supuesta y requiere un atacante que la encuentre. | 5 | Permite extraer o alterar en bloque datos de atenciones y de medidas de protección. |
 | R05 | 3 | La mensajería personal es una práctica extendida, pero la fuga requiere un engaño o un reenvío concreto. | 5 | La filtración de un operativo puede poner en riesgo al personal y a la ciudadanía. |
 | R06 | 4 | Sin DMARC, cualquiera puede enviar correo con el dominio institucional sin esfuerzo técnico. | 4 | Fraude y desinformación con daño reputacional, aunque sin exposición directa de datos de víctimas. |
+| R07 | 3 | Las fallas de disco y los borrados ocurren con cierta regularidad y los respaldos no se han probado. | 4 | Se perderían expedientes y documentos sin copia externa que permita recuperarlos todos. |
+| R08 | 3 | El portal es público y sus componentes sin actualizar se exploran con herramientas automatizadas. | 4 | La alteración del portal afecta la transparencia y la imagen institucional, y obliga a restaurarlo. |
+| R09 | 3 | Requiere que el atacante esté dentro del alcance de la señal y conozca o capture la clave compartida. | 4 | Da acceso a la red interna y al tráfico de los usuarios de la sede. |
+| R10 | 3 | Necesita un primer equipo comprometido; desde ahí la red plana no pone barreras. | 4 | Un incidente local se extiende a los servidores y a varias unidades. |
+| R11 | 4 | Las descargas y las memorias USB son de uso diario y los usuarios pueden instalar programas. | 3 | Afecta a equipos concretos, que se pueden reinstalar, con interrupción del trabajo del área. |
+| R12 | 4 | Los cortes de energía o de enlace son esperables en oficinas territoriales con un solo proveedor. | 3 | Suspende la atención en línea de la oficina afectada hasta recuperar el servicio; no expone datos. |
+| R13 | 3 | El conocimiento depende de una sola persona, por lo que una ausencia o un cambio de personal es posible. | 4 | Retrasa la recuperación de servidores y cuentas, y puede prolongar una interrupción. |
+| R14 | 2 | Exige acceder al dispositivo o a la clave de firma de otra persona. | 5 | Un documento firmado en nombre de una autoridad tiene efectos legales. |
+| R15 | 3 | El registro manual sin doble control permite errores periódicos. | 3 | Genera diferencias en la recaudación que se pueden corregir al conciliar. |
+| R16 | 3 | La impresión de oficios es habitual y no hay retiro controlado. | 2 | Afecta a documentos sueltos y a un número reducido de personas. |
+| R17 | 2 | La institución no es un objetivo frecuente de este tipo de ataque. | 3 | Deja el portal fuera de servicio temporalmente, sin pérdida de datos. |
+| R18 | 2 | Requiere un usuario interno que busque o abra carpetas que no le corresponden. | 3 | Expone datos personales de un grupo acotado, el personal de la institución. |
+| R19 | 2 | Las fallas de impresoras y escáneres son ocasionales. | 1 | Hay otros equipos y la tarea se puede posponer. |
 
 **Mapa de calor 5×5 ⚪.** Cada celda muestra el nivel (P × I), su clasificación (C crítico, A alto, M moderado, B bajo) y los identificadores de los riesgos ubicados en ella. Las filas son el impacto y las columnas la probabilidad.
 
@@ -609,14 +622,13 @@ Con el plan aplicado no quedaría ningún riesgo crítico: 3 altos, 11 moderados
 
 La sección 2.5 explica por qué se eligió cada control de los seis riesgos de mayor prioridad frente a sus alternativas.
 
-## Pendientes de verificación
+## Limitaciones del trabajo
 
-1. **Vigencia del organigrama.** El organigrama del portal es una imagen publicada en 2019; falta contrastarlo con la reforma del estatuto orgánico (Acuerdo Ministerial 155) que enlaza la ficha LOTAIP del literal a1.
-2. **Plataformas reales.** La plataforma de correo, la gestión documental y el registro de atenciones no son públicos; en la réplica son elementos generados 🟣.
-3. **Medidas de protección.** El informe no detalla si las 166 medidas administrativas de protección corresponden en su totalidad a la protección de mujeres víctimas de violencia.
-4. **Monto ejecutado en 2025.** Difiere entre el informe narrativo (USD 1.084.669,44) y la ficha LOTAIP del literal g (USD 1.088.769,43). Por eso se usa el presupuesto asignado (USD 1.089.142,17), que coincide en ambas fuentes (GPN, 2026c; GPN, 2026d).
-5. **Actualización del EGSI.** Fuentes de prensa jurídica reportan una reforma de 2026 a los anexos del EGSI; debe confirmarse en el Registro Oficial antes de la entrega final.
-6. **Versión del EGSI y alineación con ISO/IEC.** El texto del acuerdo consultado no indica un número de versión del EGSI ni lo vincula con ISO/IEC 27001:2022 o 27002:2022; el anexo no pudo leerse. Hasta confirmarlo en el Registro Oficial, el documento no afirma ni una cosa ni la otra.
+Estos puntos no se pueden resolver con la información pública disponible; se declaran para delimitar el alcance.
+
+1. **Plataformas reales.** La plataforma de correo, la gestión documental y el registro de atenciones no son públicos; en la réplica son elementos generados 🟣.
+2. **Medidas de protección.** El informe no detalla si las 166 medidas administrativas de protección corresponden en su totalidad a la protección de mujeres víctimas de violencia.
+3. **Monto ejecutado en 2025.** Difiere entre el informe narrativo (USD 1.084.669,44) y la ficha LOTAIP del literal g (USD 1.088.769,43). Por eso se usa el presupuesto asignado (USD 1.089.142,17), que coincide en ambas fuentes (GPN, 2026c; GPN, 2026d).
 
 ## Referencias
 
@@ -650,7 +662,11 @@ International Organization for Standardization & International Electrotechnical 
 
 Ley Orgánica de Protección de Datos Personales. (2021). Registro Oficial Quinto Suplemento No. 459, 26 de mayo de 2021. https://www.gob.ec/regulaciones/ley-organica-proteccion-datos-personales
 
-Ministerio de Telecomunicaciones y de la Sociedad de la Información. (2024). *Acuerdo Nro. MINTEL-MINTEL-2024-0003* [Expedición del Esquema Gubernamental de Seguridad de la Información, EGSI]. Registro Oficial Tercer Suplemento No. 509, 1 de marzo de 2024. https://www.gob.ec/regulaciones/mintel-mintel-2024-0003
+Ministerio de Gobierno. (2024). *Acuerdo Ministerial Nro. 155* [Reforma al estatuto orgánico del Ministerio de Gobierno]. https://www.gobernacionnapo.gob.ec/new/wp-content/uploads/2024/06/ministerial_155_aprobaciOn_de_reforma_del_estatuto_orgAnico_21_03_24-signed0686655001711662849.pdf
+
+Ministerio de Telecomunicaciones y de la Sociedad de la Información. (2024). *Acuerdo Nro. MINTEL-MINTEL-2024-0003* [Expedición del Esquema Gubernamental de Seguridad de la Información, EGSI]. Registro Oficial Tercer Suplemento No. 509, 1 de marzo de 2024. https://www.gobiernoelectronico.gob.ec/wp-content/uploads/2024/03/Registro-Oficial-Acuerdo-Ministerial-No.-0003-2024-EGSI-version-3.0.pdf
+
+Ministerio de Telecomunicaciones y de la Sociedad de la Información. (2026). *Acuerdo Nro. MINTEL-MINTEL-2026-0008* [Reforma al Acuerdo MINTEL-MINTEL-2024-0003, EGSI]. Registro Oficial Séptimo Suplemento No. 399, 28 de octubre de 2026. https://www.gobiernoelectronico.gob.ec/wp-content/uploads/2026/11/Reforma-Acuerdo-No.-MINTEL-MINTEL-2024-0003-EGSI-v3_Micrositio.pdf
 
 National Institute of Standards and Technology. (s. f.). *Glossary*. Computer Security Resource Center. Recuperado el 18 de diciembre de 2026, de https://csrc.nist.gov/glossary
 

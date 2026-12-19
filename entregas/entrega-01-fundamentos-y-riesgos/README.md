@@ -79,13 +79,13 @@ Actividad 3 de la guía, subpuntos 3.1 a 3.4. Es el criterio de mayor peso.
 |---|---|
 | Texto del informe en formato UEA (fuente del Word): datos informativos, introducción (fundamentación teórica, antecedentes y justificación), objetivos, desarrollo, resultados, conclusiones parciales, bibliografía en APA 7 y anexos | [documento/INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) |
 | **Informe de avance en el formato oficial CPE-UEA (Word)** | [documento/INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) |
-| [documento/INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | Mismo informe en PDF, 43 páginas. Es la versión para cargar en la plataforma. |
+| [documento/INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | Mismo informe en PDF, 45 páginas. Es la versión para cargar en la plataforma. |
 | Evidencias: 3 hojas de cálculo, 3 formatos del diagrama final, 2 del inicial y el registro de procedencia | [evidencias/](evidencias/) |
 | Scripts para regenerar las evidencias y el informe | [herramientas/](herramientas/) |
 | Informe en Word y PDF | ✅ [INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) y [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf), en el formato oficial CPE-UEA |
 
 - Citas de no más de 5 años y bibliografía en APA 7. Las referencias se verificaron en fuentes públicas el 19 de diciembre de 2026.
-- El informe declara seis puntos pendientes de verificación (vigencia del organigrama, plataformas reales, medidas de protección, monto ejecutado, actualización del EGSI, y versión del EGSI y su alineación con ISO). Esa revisión corrigió un dato: el texto del Acuerdo MINTEL-MINTEL-2024-0003 no indica una «versión 3.0» del EGSI ni su alineación con ISO/IEC 27001, por lo que el informe ya no lo afirma.
+- Con fuentes oficiales se confirmaron la estructura del organigrama (Acuerdo Ministerial Nro. 155), que el EGSI es versión 3.0 basada en ISO/IEC 27001, 27002 y 27005, y su reforma de 2026 (Acuerdo MINTEL-MINTEL-2026-0008). El informe declara tres limitaciones que la información pública no permite resolver: plataformas reales, detalle de las medidas de protección y monto ejecutado en 2025.
 - Las columnas calculadas (criticidad CID, nivel de riesgo, mapa de calor) usan fórmulas y se recalculan al editar las valoraciones.
 
 ## 5. Diapositivas y guion (1 punto)
@@ -169,14 +169,14 @@ En las diapositivas y las hojas de cálculo los símbolos se dibujan como círcu
 - [x] Subpuntos 1.1 a 3.4 desarrollados.
 - [x] Las nueve evidencias de [evidencias/](evidencias/) existen y coinciden con el documento fuente (verificado al regenerarlas).
 - [x] Cifras coherentes entre README, informe, documento fuente, guion y diapositivas.
-- [ ] Revisar los 6 puntos de «Pendientes de verificación» del informe y decidir cuáles se resuelven antes de entregar.
+- [x] Pendientes de verificación revisados: tres resueltos y tres declarados como limitaciones.
 
 **Informe y evidencias (criterio 4)**
 
 - [x] Datos informativos completos: integrantes, carrera, docente y periodo.
 - [x] Citas de no más de 5 años y bibliografía en APA 7.
 - [x] Todos los enlaces internos funcionan.
-- [x] Informe exportado a Word y PDF (43 páginas).
+- [x] Informe exportado a Word y PDF (45 páginas).
 - [ ] Leer el PDF completo una vez: tablas, imágenes y saltos de página.
 
 **Diapositivas y guion (criterio 5)**

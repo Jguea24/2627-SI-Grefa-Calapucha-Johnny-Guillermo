@@ -80,6 +80,9 @@ TITULOS = {
     31: "Glosario de siglas",
 }
 FORZAR_ANEXO = {27}
+# Word no mantiene el rótulo junto a una tabla anidada en una celda: líneas en blanco que lo pasan a la
+# página siguiente. Clave: número de tabla en el informe. Revisar en el PDF si cambia el texto.
+EMPUJAR = {9: 3}
 COLOR_NIVEL = {"C": "F4B6B6", "A": "F8D7A9", "M": "FFF2B3", "B": "D9EAD3"}
 
 doc = Document(str(PLANTILLA))
@@ -393,6 +396,32 @@ def pesos(filas, n):
     return ps
 
 
+def anchos_columnas(filas, n, ancho, tam):
+    """Reparte el ancho según el texto, sin que ninguna columna parta su palabra más larga."""
+    minimos = []
+    for j in range(n):
+        larga = 1
+        for k, f in enumerate(filas):
+            limpio = re.sub(r"\]\([^)]*\)|[*`\[]", "", f[j] if j < len(f) else "")
+            for palabra in limpio.split():
+                largo = len(palabra) * (1.12 if k == 0 else 1.0)   # el encabezado va en negrita
+                larga = max(larga, min(largo, 17))
+        minimos.append(larga * tam * 0.0205 + 0.26)
+    ps = pesos(filas, n)
+    anchos = [ancho * p / sum(ps) for p in ps]
+    if sum(minimos) >= ancho:
+        return [ancho * m / sum(minimos) for m in minimos]
+    fijos = set()
+    while True:
+        libre = ancho - sum(minimos[j] for j in fijos)
+        total = sum(ps[j] for j in range(n) if j not in fijos)
+        anchos = [minimos[j] if j in fijos else libre * ps[j] / total for j in range(n)]
+        cortas = {j for j in range(n) if j not in fijos and anchos[j] < minimos[j]}
+        if not cortas:
+            return anchos
+        fijos |= cortas
+
+
 def dibujar_tabla(dest, filas, num):
     n = len(filas[0])
     ancho = dest.ancho
@@ -401,8 +430,7 @@ def dibujar_tabla(dest, filas, num):
         tam = 7.5
     t = dest.celda.add_table(rows=1, cols=n) if hasattr(dest.celda, "add_table") and not isinstance(dest, DestinoDoc) else doc.add_table(rows=1, cols=n)
     bordes_tabla(t, ancho)
-    ps = pesos(filas, n)
-    anchos = [ancho * p / sum(ps) for p in ps]
+    anchos = anchos_columnas(filas, n, ancho, tam)
     mapa = filas[0][0].startswith("Impacto \\ Probabilidad")
     for i, c in enumerate(filas[0]):
         cel = t.rows[0].cells[i]
@@ -412,6 +440,8 @@ def dibujar_tabla(dest, filas, num):
         inline(p, c, True, False, tam)
         borde_inferior_celda(cel)
     fila_flags(t.rows[0], repetir=True)
+    for cel in t.rows[0].cells:   # el encabezado no se separa de la primera fila
+        cel.paragraphs[0].paragraph_format.keep_with_next = True
     for f in filas[1:]:
         vals = list(f) + [""] * (n - len(f))
         fila = t.add_row()
@@ -440,6 +470,9 @@ class DestinoDoc(Destino):
 
 
 def tabla_en_destino(dest, filas, num, titulo):
+    if dest.celda is not None:
+        for _ in range(EMPUJAR.get(num, 0)):
+            formato_par(dest.par(), None, 0, 0, 1.0, siguiente=True)
     rotulo(dest, "Tabla", num, titulo)
     dibujar_tabla(dest, filas, num)
     if dest.celda is None:
@@ -582,10 +615,7 @@ formato_par(p, WD_ALIGN_PARAGRAPH.CENTER, 10, 6, siguiente=True)
 inline(p, "Anexo D. Tablas y figura ampliadas", True, False, CUERPO + 1)
 p = dest.par()
 formato_par(p, WD_ALIGN_PARAGRAPH.LEFT, 0, 6)
-inline(p, "Las tablas de siete o más columnas y el diagrama del entorno se presentan en hojas horizontales, "
-          "después de la hoja de firmas, con la numeración que llevan en el texto: "
-          + "; ".join(f"Tabla {n}" for t, n, *_ in anexo_items if t == "tabla")
-          + "; " + "; ".join(f"Figura {n}" for t, n, *_ in anexo_items if t == "fig") + ".")
+inline(p, "Las tablas anchas y el diagrama se presentan en hojas horizontales, después de la hoja de firmas.")
 
 # ---------- Firmas ----------
 t_firmas = doc.tables[1]

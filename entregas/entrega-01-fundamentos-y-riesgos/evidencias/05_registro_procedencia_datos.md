@@ -20,7 +20,7 @@ Este registro separa los datos tomados de fuentes oficiales de los creados para 
 | P05 | Ubicación de la sede | Tena | GPN, s. f.-a | 1.2, diagrama A1.5 |
 | P06 | Cobertura territorial | 5 cantones y 20 parroquias rurales | GPN, 2026b | 1.1, 1.2, diagrama A1.5 |
 | P07 | Personal | 65 servidores públicos en 2025 | GPN, 2026c | 1.2, ACT-18, 1.5, 3.2 |
-| P08 | Estructura orgánica | Despacho, procesos adjetivos y procesos sustantivos del organigrama publicado | GPN, s. f.-c | 1.2, unidades responsables de 1.3, diagrama A1.5 |
+| P08 | Estructura orgánica | Despacho, procesos adjetivos y procesos sustantivos del organigrama publicado; coincide con el art. 11 del Acuerdo Ministerial Nro. 155 | GPN, s. f.-c; MDG, 2024 | 1.2, unidades responsables de 1.3, diagrama A1.5 |
 | P09 | Oficinas territoriales | Puestos para 5 jefaturas políticas, 20 tenencias políticas y 5 comisarías nacionales | GPN, 2026a | 1.2, ACT-02, ACT-23, 2.1, diagrama A1.5 |
 | P10 | Personal de TI | Un solo puesto de analista de TI | GPN, 2026a | 1.1, 1.2, 2.1, 2.2, 2.3, 2.5, 3.2, 3.3 (R13) |
 | P11 | Demandas ciudadanas | 496 atendidas en 2025 | GPN, 2026c | 1.2, ACT-07 |
@@ -41,9 +41,9 @@ Este registro separa los datos tomados de fuentes oficiales de los creados para 
 | P26 | Limitaciones reconocidas | Recursos humanos, logísticos y financieros limitados | GPN, 2026c | 1.2 |
 | P27 | Desafío de seguridad | Grupos delictivos organizados | GPN, 2026c | 3.2 |
 | P28 | Protección de datos personales | La LOPDP regula el tratamiento de datos personales y prevé el delegado de protección de datos | LOPDP, 2021 | 1.2, 2.2, 2.4 |
-| P29 | Esquema de seguridad del sector público | EGSI expedido por el Acuerdo MINTEL-MINTEL-2024-0003, de implementación obligatoria en el sector público (arts. 1 y 2); sin versión ni alineación ISO verificadas | MINTEL, 2024 | 1.2, 2.2 |
+| P29 | Esquema de seguridad del sector público | EGSI expedido por el Acuerdo MINTEL-MINTEL-2024-0003, de implementación obligatoria en el sector público (arts. 1 y 2); versión 3.0 basada en NTE INEN ISO/IEC 27001, 27002 y 27005; reformado por el Acuerdo MINTEL-MINTEL-2026-0008 | MINTEL, 2024, 2026 | 1.2, 2.2 |
 
-Dato no usado por discrepancia entre fuentes: el monto ejecutado en 2025 (USD 1.084.669,44 en el informe narrativo y USD 1.088.769,43 en la ficha LOTAIP del literal g). Se registra en *Pendientes de verificación* del documento.
+Dato no usado por discrepancia entre fuentes: el monto ejecutado en 2025 (USD 1.084.669,44 en el informe narrativo y USD 1.088.769,43 en la ficha LOTAIP del literal g). Se registra en *Limitaciones del trabajo* del documento.
 
 ## 2. Datos generados 🟣
 
@@ -89,7 +89,7 @@ Las razones de plausibilidad son juicio del analista ⚪. La columna *Dato públ
 6. **Vulnerabilidades supuestas.** Las vulnerabilidades se suponen para la réplica con fines didácticos. No provienen de pruebas y no describen los sistemas reales, sobre los que no se ejecutó ninguna acción técnica.
 7. **Productos.** No se atribuyen marcas ni productos a la institución, salvo las plataformas del Estado que figuran en sus fuentes oficiales (P19, P23). Los demás productos se nombran solo como propuesta, por ejemplo Wazuh.
 8. **Estimaciones y propuestas.** Las estimaciones (por ejemplo, unas 65 cuentas de usuario), las valoraciones CID, las unidades responsables y los controles propuestos son juicio del analista ⚪, no datos generados, y se identifican así en el documento.
-9. **Prevalencia de la fuente oficial.** Si una fuente oficial contradice un dato generado, se corrige el dato generado. Las discrepancias entre fuentes oficiales se registran en *Pendientes de verificación* y no se usan hasta resolverse.
+9. **Prevalencia de la fuente oficial.** Si una fuente oficial contradice un dato generado, se corrige el dato generado. Las discrepancias entre fuentes oficiales se registran en *Limitaciones del trabajo* y no se usan hasta resolverse.
 10. **Trazabilidad.** Cada dato tiene un identificador (P o G) y una ubicación en el documento. Al cambiar un dato se actualizan el documento, este registro y las evidencias.
 
 ## Fuentes
@@ -114,6 +114,10 @@ Gobernación de la Provincia de Napo. (2026d). *Presupuesto de la institución: 
 
 Ley Orgánica de Protección de Datos Personales. (2021). Registro Oficial Quinto Suplemento No. 459, 26 de mayo de 2021. https://www.gob.ec/regulaciones/ley-organica-proteccion-datos-personales
 
-Ministerio de Telecomunicaciones y de la Sociedad de la Información. (2024). *Acuerdo Nro. MINTEL-MINTEL-2024-0003* [Expedición del Esquema Gubernamental de Seguridad de la Información, EGSI]. Registro Oficial Tercer Suplemento No. 509, 1 de marzo de 2024. https://www.gob.ec/regulaciones/mintel-mintel-2024-0003
+Ministerio de Gobierno. (2024). *Acuerdo Ministerial Nro. 155* [Reforma al estatuto orgánico del Ministerio de Gobierno]. https://www.gobernacionnapo.gob.ec/new/wp-content/uploads/2024/06/ministerial_155_aprobaciOn_de_reforma_del_estatuto_orgAnico_21_03_24-signed0686655001711662849.pdf
+
+Ministerio de Telecomunicaciones y de la Sociedad de la Información. (2024). *Acuerdo Nro. MINTEL-MINTEL-2024-0003* [Expedición del Esquema Gubernamental de Seguridad de la Información, EGSI]. Registro Oficial Tercer Suplemento No. 509, 1 de marzo de 2024. https://www.gobiernoelectronico.gob.ec/wp-content/uploads/2024/03/Registro-Oficial-Acuerdo-Ministerial-No.-0003-2024-EGSI-version-3.0.pdf
+
+Ministerio de Telecomunicaciones y de la Sociedad de la Información. (2026). *Acuerdo Nro. MINTEL-MINTEL-2026-0008* [Reforma al Acuerdo MINTEL-MINTEL-2024-0003, EGSI]. Registro Oficial Séptimo Suplemento No. 399, 28 de octubre de 2026. https://www.gobiernoelectronico.gob.ec/wp-content/uploads/2026/11/Reforma-Acuerdo-No.-MINTEL-MINTEL-2024-0003-EGSI-v3_Micrositio.pdf
 
 Verizon. (2025). *2025 Data breach investigations report*. https://www.verizon.com/business/resources/reports/2025-dbir-data-breach-investigations-report.pdf

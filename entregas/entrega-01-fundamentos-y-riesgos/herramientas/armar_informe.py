@@ -15,8 +15,8 @@ def entre(a, b):
     return DOC[i:DOC.index(b, i)]
 
 etiquetas = entre("| Etiqueta | Significado |", "\n\nCuando una frase").strip()
-resultados = entre("## 1. Caracterización del entorno", "## Pendientes de verificación")
-pendientes = entre("1. **Vigencia del organigrama.**", "## Referencias").strip()
+resultados = entre("## 1. Caracterización del entorno", "## Limitaciones del trabajo")
+pendientes = entre("Estos puntos no se pueden resolver", "## Referencias").strip()
 refs_doc = DOC[DOC.index("## Referencias") + len("## Referencias"):].strip().split("\n\n")
 
 # Resultados: sin marcas de tabla, con encabezados bajados dos niveles y enlaces relativos a las evidencias
@@ -98,7 +98,7 @@ El Marco de Ciberseguridad (CSF) 2.0 del National Institute of Standards and Tec
 
 El panorama de amenazas de la European Union Agency for Cybersecurity [ENISA] (2024) identifica, entre las amenazas principales, el ransomware, el malware, la ingeniería social y las amenazas contra los datos y contra la disponibilidad. Además, registra a la administración pública (19 %), el transporte (11 %) y las finanzas (9 %) como los sectores con más eventos entre julio de 2023 y junio de 2024. El informe de Verizon (2025) coincide en la importancia del factor humano: indica que el abuso de credenciales fue el vector de acceso inicial más frecuente (22 %) y que el elemento humano intervino en cerca del 60 % de las brechas.
 
-En Ecuador, el Esquema Gubernamental de Seguridad de la Información (EGSI) fue expedido por el Ministerio de Telecomunicaciones y de la Sociedad de la Información [MINTEL] (2024) como el mecanismo para implementar el sistema de gestión de seguridad de la información en el sector público, y es de implementación obligatoria para las entidades públicas. Por otro lado, la Ley Orgánica de Protección de Datos Personales [LOPDP] (2021) regula el tratamiento de los datos personales, incluidos los datos sensibles.
+En Ecuador, el Esquema Gubernamental de Seguridad de la Información (EGSI) fue expedido por el Ministerio de Telecomunicaciones y de la Sociedad de la Información [MINTEL] (2024) como el mecanismo para implementar el sistema de gestión de seguridad de la información en el sector público, y es de implementación obligatoria para las entidades públicas. Su versión vigente es la 3.0, basada en la familia NTE INEN ISO/IEC 27000, con los anexos sustituidos en octubre de 2026 (MINTEL, 2024, 2026). Por otro lado, la Ley Orgánica de Protección de Datos Personales [LOPDP] (2021) regula el tratamiento de los datos personales, incluidos los datos sensibles.
 
 La Gobernación de la Provincia de Napo [GPN] es una entidad pública de la Función Ejecutiva (GPN, 2026b). En 2025 contó con 65 servidores públicos y otorgó 166 medidas administrativas de protección (GPN, 2026c); su distributivo de personal contempla un solo puesto de analista de tecnologías de la información (GPN, 2026a).
 
@@ -189,7 +189,7 @@ CONCLUSIONES = f"""## Conclusiones parciales
 5. **Riesgo residual.** Con el plan aplicado no quedaría ningún riesgo crítico. Los tres altos que persisten conservan impacto catastrófico, por lo que deben mantenerse bajo monitoreo y aceptarse formalmente por la máxima autoridad.
 6. **Alcance y límites.** Toda la infraestructura técnica, las vulnerabilidades y las estimaciones de probabilidad e impacto son supuestas o son juicio del analista; no constituyen hallazgos sobre los sistemas reales de la Gobernación. La matriz de riesgos queda lista para ampliarse con las entregas 2, 3 y 4.
 
-### Pendientes de verificación
+### Limitaciones del trabajo
 
 {pendientes}
 """
@@ -222,7 +222,7 @@ ANEXOS = """## Anexos
 | CIS Controls v8 | 41 salvaguardas del IG1 y 6 de IG2 e IG3 | Contraste con la tabla oficial de grupos de implementación (153 salvaguardas; 56 en el IG1) | Las 41 pertenecen al IG1. Las 6 restantes (8.4, 8.9, 9.5, 12.2 y 16.1 del IG2; 13.10 del IG3) se señalan aparte. |
 | ISO/IEC 27002:2022 | 39 controles | Contraste con un listado público de los 93 controles; la norma es de pago | Todos existen. El listado no es la norma oficial, por lo que se recomienda un contraste final con el texto licenciado. |
 | ISO/IEC 27001:2022 | Cláusulas 4 a 10 y subcláusulas citadas | Listado público de las cláusulas; las subcláusulas 6.1.2, 6.1.3 y 6.3 se confirmaron solo en fuentes secundarias | Pendiente de contraste con el texto de la norma. |
-| EGSI | Acuerdo MINTEL-MINTEL-2024-0003 | Lectura del texto del acuerdo (artículos 1 y 2) | El texto consultado no indica un número de versión ni la alineación con ISO/IEC; por eso el informe no los afirma. |
+| EGSI | Acuerdos MINTEL-MINTEL-2024-0003 y 2026-0008 | Lectura del texto publicado en el Registro Oficial (2024) y del texto consolidado con la reforma (2026) | Versión 3.0, basada en NTE INEN ISO/IEC 27001, 27002 y 27005. |
 
 ### Anexo C. Glosario de siglas
 
