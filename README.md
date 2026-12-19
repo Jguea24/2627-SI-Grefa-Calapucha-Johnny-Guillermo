@@ -16,7 +16,7 @@
 | Estructura de entregas ([entregas/](entregas/)) | ✅ Creada: 4 etapas con sus carpetas y su README. Todavía sin contenido técnico. |
 | **Organización** | ✅ **Definida:** Gobernación de Napo (caso de estudio institucional), entidad pública real de la provincia de Napo, Ecuador. Solo se usa información pública; el entorno técnico se analiza sobre una réplica simulada. |
 | Equipo de trabajo (individual o hasta 3 personas) | ✅ Definido: Grefa Calapucha Johnny Guillermo, Gutierres Arrobo Maria Fernanda y Toala Columba Estefany Gabriela. Docente: Fernandez Sanchez Edwin Gustavo. |
-| Entrega 1: Fundamentos y riesgos | 🔄 En desarrollo: informe (Markdown, Word y PDF), evidencias, guion y diapositivas listos. Falta grabar y subir el video. |
+| Entrega 1: Fundamentos y riesgos | 🔄 En desarrollo: informe (Markdown, Word y PDF), evidencias, guion, diapositivas y enlace del video listos. |
 | Entrega 2: Seguridad web | ⏳ Sin iniciar |
 | Entrega 3: Seguridad en bases de datos | ⏳ Sin iniciar |
 | Entrega 4: Redes LAN/Wi-Fi y propuesta final (incluye el informe final y el video de 10 a 15 minutos) | ⏳ Sin iniciar |
