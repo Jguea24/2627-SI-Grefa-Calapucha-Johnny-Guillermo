@@ -6,10 +6,10 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797689255.8964412,
-    "seen": 1797689488.8933048,
-    "ast_hash": "315f2f0711c5805d584fb7d3a7a178a5",
-    "semantic_hash": "315f2f0711c5805d584fb7d3a7a178a5"
+    "mtime": 1797690684.7958434,
+    "seen": 1797690801.7149124,
+    "ast_hash": "066279cf28dadfa92906bb249d2361f0",
+    "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
     "mtime": 1797688165.9572277,
@@ -96,10 +96,10 @@
     "semantic_hash": "a2ebf23597b795adb20618607846c828"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/README.md": {
-    "mtime": 1797689255.8974068,
-    "seen": 1797689488.8933048,
-    "ast_hash": "d0fc7fbf368638b53fbbc027b4add12f",
-    "semantic_hash": "d0fc7fbf368638b53fbbc027b4add12f"
+    "mtime": 1797690684.7948945,
+    "seen": 1797690801.7149124,
+    "ast_hash": "291f2b70c854c9102f932bf57b8ec04d",
+    "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/exportar_informe_word.py": {
     "mtime": 1797689339.3522673,
@@ -112,5 +112,17 @@
     "seen": 1797689488.89121,
     "ast_hash": "5047959e0b54e0d28dcf1956a721982b",
     "semantic_hash": "5047959e0b54e0d28dcf1956a721982b"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/exportar_informe_cpe_uea.py": {
+    "mtime": 1797690637.3527825,
+    "seen": 1797690801.7149124,
+    "ast_hash": "7d31706902777fd54adc2d9c7e72b8f6",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_CPE-UEA_01.pdf": {
+    "mtime": 1797690662.8263834,
+    "seen": 1797690801.7149124,
+    "ast_hash": "093521b6007661c6867ba0a0b4dd3b9d",
+    "semantic_hash": ""
   }
 }
