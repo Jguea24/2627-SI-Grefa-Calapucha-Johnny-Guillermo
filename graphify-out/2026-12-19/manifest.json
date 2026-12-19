@@ -1,0 +1,116 @@
+{
+  "README.md": {
+    "mtime": 1797689476.8662758,
+    "seen": 1797689583.6802866,
+    "ast_hash": "95d483b42896849e5b145463de3809ac",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
+    "mtime": 1797689255.8964412,
+    "seen": 1797689488.8933048,
+    "ast_hash": "315f2f0711c5805d584fb7d3a7a178a5",
+    "semantic_hash": "315f2f0711c5805d584fb7d3a7a178a5"
+  },
+  "entregas/entrega-02-seguridad-web/README.md": {
+    "mtime": 1797688165.9572277,
+    "seen": 1797689583.6802866,
+    "ast_hash": "bcae02a2e34602d814118efc131376f7",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-03-seguridad-bases-de-datos/README.md": {
+    "mtime": 1797688165.9943378,
+    "seen": 1797689583.6802866,
+    "ast_hash": "af70b4bdb536f5085aa8772ec4d987e8",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-04-redes-y-propuesta-final/README.md": {
+    "mtime": 1797688166.0308318,
+    "seen": 1797689583.6802866,
+    "ast_hash": "15090796d8df0d7d287d09f3ef61ae15",
+    "semantic_hash": ""
+  },
+  "guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf": {
+    "mtime": 1797639832.5003521,
+    "seen": 1797641829.2676892,
+    "ast_hash": "081ae94609386aaec2832a2e6e002f77",
+    "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md": {
+    "mtime": 1797685290.1764414,
+    "seen": 1797685436.5893457,
+    "ast_hash": "d61b0cf4ec1360abb8e123ebfc3e49c3",
+    "semantic_hash": "d61b0cf4ec1360abb8e123ebfc3e49c3"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.png": {
+    "mtime": 1797682623.1145256,
+    "seen": 1797682749.4671357,
+    "ast_hash": "27d873d260acbe6e001f2cc6d7b1ad21",
+    "semantic_hash": "27d873d260acbe6e001f2cc6d7b1ad21"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.svg": {
+    "mtime": 1797682620.5544255,
+    "seen": 1797682749.4671357,
+    "ast_hash": "c91a9f82b4e8cbfe996684826cb82571",
+    "semantic_hash": "c91a9f82b4e8cbfe996684826cb82571"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
+    "mtime": 1797685197.0189948,
+    "seen": 1797685436.5893457,
+    "ast_hash": "8adc08f65a68e891ec179882d8396e82",
+    "semantic_hash": "8adc08f65a68e891ec179882d8396e82"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
+    "mtime": 1797683238.3358102,
+    "seen": 1797683274.6142201,
+    "ast_hash": "ddf6c4065d29e4565679c437d32560d5",
+    "semantic_hash": "ddf6c4065d29e4565679c437d32560d5"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.md": {
+    "mtime": 1797689255.9973345,
+    "seen": 1797689488.8933048,
+    "ast_hash": "36520fe846264b9ac4818dc7eed68100",
+    "semantic_hash": "36520fe846264b9ac4818dc7eed68100"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_VIDEO_01.md": {
+    "mtime": 1797688240.8371358,
+    "seen": 1797688424.6011014,
+    "ast_hash": "9ae16cfda99de5f5f5649c901b869397",
+    "semantic_hash": "9ae16cfda99de5f5f5649c901b869397"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/armar_informe.py": {
+    "mtime": 1797689244.994157,
+    "seen": 1797689488.89121,
+    "ast_hash": "ce1ca69544501c6dcf52ee14f6d4ac3b",
+    "semantic_hash": "ce1ca69544501c6dcf52ee14f6d4ac3b"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/generar_evidencias.py": {
+    "mtime": 1797688192.080773,
+    "seen": 1797688424.6000967,
+    "ast_hash": "bfb0ff0e5e30ef3d07a8e2489f81fada",
+    "semantic_hash": "bfb0ff0e5e30ef3d07a8e2489f81fada"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/generar_presentacion.js": {
+    "mtime": 1797688204.3265896,
+    "seen": 1797688424.6000967,
+    "ast_hash": "a2ebf23597b795adb20618607846c828",
+    "semantic_hash": "a2ebf23597b795adb20618607846c828"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/README.md": {
+    "mtime": 1797689255.8974068,
+    "seen": 1797689488.8933048,
+    "ast_hash": "d0fc7fbf368638b53fbbc027b4add12f",
+    "semantic_hash": "d0fc7fbf368638b53fbbc027b4add12f"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/exportar_informe_word.py": {
+    "mtime": 1797689339.3522673,
+    "seen": 1797689488.89121,
+    "ast_hash": "fa8f332e4245d6beb99697755226d4f5",
+    "semantic_hash": "fa8f332e4245d6beb99697755226d4f5"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/exportar_pdf.ps1": {
+    "mtime": 1797688656.1491785,
+    "seen": 1797689488.89121,
+    "ast_hash": "5047959e0b54e0d28dcf1956a721982b",
+    "semantic_hash": "5047959e0b54e0d28dcf1956a721982b"
+  }
+}

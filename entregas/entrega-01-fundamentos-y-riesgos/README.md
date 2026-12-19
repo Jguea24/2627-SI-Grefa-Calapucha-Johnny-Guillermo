@@ -141,6 +141,7 @@ El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciale
 | [herramientas/armar_informe.py](herramientas/armar_informe.py) | Arma el informe a partir del documento fuente. |
 | [herramientas/generar_presentacion.js](herramientas/generar_presentacion.js) | Genera las diapositivas a partir de los datos del caso y del guion. |
 | [herramientas/exportar_informe_word.py](herramientas/exportar_informe_word.py) | Convierte el informe en Markdown a Word. |
+| [herramientas/exportar_informe_cpe_uea.py](herramientas/exportar_informe_cpe_uea.py) | Vuelca el informe en la plantilla oficial CPE-UEA (Word y PDF). |
 | [herramientas/exportar_pdf.ps1](herramientas/exportar_pdf.ps1) | Con Microsoft Word, actualiza la tabla de contenido y exporta el PDF. |
 
 ## Convención de etiquetas de datos
