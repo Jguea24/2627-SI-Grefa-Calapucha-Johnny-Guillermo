@@ -2,7 +2,7 @@
 
 > God node · 30 connections · `entregas/entrega-1-fundamentos-y-riesgos/README.md`
 
-**Community:** [Plan de entregas y escenario](Plan_de_entregas_y_escenario.md)
+**Community:** [Evidencias, etiquetas y diagramas](Evidencias,_etiquetas_y_diagramas.md)
 
 ## Connections by Relation
 
@@ -32,7 +32,7 @@
 - Estructura común de cada entrega `EXTRACTED`
 
 ### implements
-- [Actividad 2: Fundamentos, modelos y estándares de seguridad](Actividad_2-_Fundamentos,_modelos_y_estándares_de_seguridad.md) `EXTRACTED`
+- Actividad 2: Fundamentos, modelos y estándares de seguridad `EXTRACTED`
 - Actividad 3: Gestión del riesgo, amenazas y vulnerabilidades `EXTRACTED`
 - Actividad 1: Caracterización del entorno organizacional y activos `EXTRACTED`
 

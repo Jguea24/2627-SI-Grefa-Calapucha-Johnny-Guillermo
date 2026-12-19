@@ -2,7 +2,7 @@
 
 > God node · 19 connections · `entregas/entrega-1-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.png`
 
-**Community:** [Activos críticos del caso](Activos_críticos_del_caso.md)
+**Community:** [Evidencias, etiquetas y diagramas](Evidencias,_etiquetas_y_diagramas.md)
 
 ## Connections by Relation
 

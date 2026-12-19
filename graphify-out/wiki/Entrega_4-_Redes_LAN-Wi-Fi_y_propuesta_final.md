@@ -2,7 +2,7 @@
 
 > God node · 27 connections · `entregas/entrega-4-redes-y-propuesta-final/README.md`
 
-**Community:** [Plan de entregas y escenario](Plan_de_entregas_y_escenario.md)
+**Community:** [Redes, presentación final y APA](Redes,_presentación_final_y_APA.md)
 
 ## Connections by Relation
 

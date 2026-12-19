@@ -2,7 +2,7 @@
 
 > God node · 18 connections · `entregas/entrega-2-seguridad-web/README.md`
 
-**Community:** [Plan de entregas y escenario](Plan_de_entregas_y_escenario.md)
+**Community:** [Seguridad web y bases de datos](Seguridad_web_y_bases_de_datos.md)
 
 ## Connections by Relation
 
