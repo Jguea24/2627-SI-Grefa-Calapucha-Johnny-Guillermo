@@ -2,7 +2,7 @@
 
 **Seguridad Informática UEA-L-UFPTI-015 · Guía de Prácticas #01 · Caso: Gobernación de Napo (caso de estudio institucional)**
 
-> Estado: borrador para revisión, 19 de diciembre de 2026.
+> Estado: versión de entrega, 19 de diciembre de 2026.
 > Los textos entre corchetes `[ ]` son datos que debe completar quien presenta. No se inventaron nombres, cargos ni cifras.
 
 ## Contenido

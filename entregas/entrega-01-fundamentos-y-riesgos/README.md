@@ -4,7 +4,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | 🔄 En desarrollo. Informe, evidencias, guion, diapositivas y enlace del video listos. |
+| Estado | ✅ Entregada. Informe, evidencias, guion, diapositivas y enlace del video. |
 | Caso de estudio | **Gobernación de Napo (caso de estudio institucional)**: entidad pública real de la provincia de Napo, Ecuador. Solo información pública; el entorno técnico es una réplica simulada. |
 | Integrantes | Grefa Calapucha Johnny Guillermo, Gutierres Arrobo Maria Fernanda y Toala Columba Estefany Gabriela |
 | Docente | Fernandez Sanchez Edwin Gustavo |

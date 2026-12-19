@@ -54,7 +54,7 @@ CABECERA = f"""# Informe de avance de la Guía de Prácticas #01: Entrega 01, fu
 **Seguridad Informática (UEA-L-UFPTI-015) · Universidad Estatal Amazónica**
 Caso de estudio: Gobernación de Napo (caso de estudio institucional)
 
-> Estado: borrador para revisión, 19 de diciembre de 2026. El informe sigue el formato UEA del Componente de Aplicación y Experimentación (introducción, desarrollo, resultados, conclusiones, bibliografía y anexos). Se entrega también en Word y PDF, generados a partir de este archivo con los scripts de herramientas/.
+> Estado: versión de entrega, 19 de diciembre de 2026. El informe sigue el formato UEA del Componente de Aplicación y Experimentación (introducción, desarrollo, resultados, conclusiones, bibliografía y anexos). Se entrega también en Word y PDF, generados a partir de este archivo con los scripts de herramientas/.
 
 ## Contenido
 
@@ -83,7 +83,7 @@ Caso de estudio: Gobernación de Napo (caso de estudio institucional)
 | Integrantes | Grefa Calapucha Johnny Guillermo; Gutierres Arrobo Maria Fernanda; Toala Columba Estefany Gabriela |
 | Docente | Fernandez Sanchez Edwin Gustavo |
 | Periodo académico | 2026 - 2027 |
-| Fecha del borrador | 19 de diciembre de 2026 |
+| Fecha del informe | 19 de diciembre de 2026 |
 """
 
 INTRO = """## Introducción
