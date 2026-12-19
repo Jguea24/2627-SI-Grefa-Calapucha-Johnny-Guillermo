@@ -1,15 +1,15 @@
 # Matriz de riesgos A3.3 del caso (19 riesgos)
 
-> God node · 33 connections · `entregas/entrega-1-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
+> God node · 37 connections · `entregas/entrega-01-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
 
-**Community:** [Matriz de riesgos y tratamiento](Matriz_de_riesgos_y_tratamiento.md)
+**Community:** [Priorización y riesgos críticos](Priorización_y_riesgos_críticos.md)
 
 ## Connections by Relation
 
 ### contains
 - [Desarrollo de las secciones 1 a 3 (Entrega 01)](Desarrollo_de_las_secciones_1_a_3_Entrega_01.md) `EXTRACTED`
-- R02 Ransomware `EXTRACTED`
 - R01 Robo de credenciales por phishing `EXTRACTED`
+- R02 Ransomware `EXTRACTED`
 - Justificación de probabilidad e impacto de los seis riesgos de mayor prioridad `EXTRACTED`
 - R03 Acceso no autorizado o divulgación por un usuario interno `EXTRACTED`
 - R04 Ataque a la base de datos (inyección SQL) `EXTRACTED`
@@ -37,11 +37,15 @@
 - Matriz de riesgos `EXTRACTED`
 
 ### references
+- [Informe de avance 01 en formato UEA (INFORME_AVANCE_01.md)](Informe_de_avance_01_en_formato_UEA_INFORME_AVANCE_01.md.md) `EXTRACTED`
 - Amenazas internas y externas del caso (T01 a T12) `EXTRACTED`
+- Guion cronometrado del video de la Entrega 01 (GUION_VIDEO_01.md) `EXTRACTED`
 - Registro de procedencia de datos de la Entrega 01 `EXTRACTED`
 - Perfiles de atacantes aplicados al caso `EXTRACTED`
-- Datos generados con su razón de plausibilidad (G01 a G27) `EXTRACTED`
 - Evidencia A3.3-matriz-riesgos.xlsx (matriz, mapa de calor y priorización) `EXTRACTED`
+- Datos generados con su razón de plausibilidad (G01 a G27) `EXTRACTED`
+- Presentación del video: PRESENTACION_01.pptx (11 diapositivas) `EXTRACTED`
+- Rúbrica de la Entrega 01 (10 puntos): organización 2, estándares 1, matriz 3, informe 1, diapositivas y guion 1, video 1 y repositorio 1 `EXTRACTED`
 - Priorización de los riesgos del caso `EXTRACTED`
 - Cláusulas de ISO/IEC 27001:2022 aplicadas al SGSI del caso (4.1 a 10.2) `EXTRACTED`
 

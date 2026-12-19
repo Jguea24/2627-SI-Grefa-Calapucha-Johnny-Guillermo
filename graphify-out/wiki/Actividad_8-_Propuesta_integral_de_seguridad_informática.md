@@ -2,7 +2,7 @@
 
 > God node · 21 connections · `guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf`
 
-**Community:** [Conceptos y actividades de la guía](Conceptos_y_actividades_de_la_guía.md)
+**Community:** [Guía, actividades y entrega final](Guía,_actividades_y_entrega_final.md)
 
 ## Connections by Relation
 

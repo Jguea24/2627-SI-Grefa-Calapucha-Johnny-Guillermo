@@ -1,8 +1,8 @@
 # Inventario de 25 activos de información del caso (ACT-01 a ACT-25)
 
-> God node · 20 connections · `entregas/entrega-1-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
+> God node · 20 connections · `entregas/entrega-01-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
 
-**Community:** [Activos críticos del caso](Activos_críticos_del_caso.md)
+**Community:** [Entorno, activos y conectividad](Entorno,_activos_y_conectividad.md)
 
 ## Connections by Relation
 

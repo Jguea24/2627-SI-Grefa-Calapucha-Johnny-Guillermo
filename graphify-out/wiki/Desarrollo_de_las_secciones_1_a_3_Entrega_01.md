@@ -1,13 +1,13 @@
 # Desarrollo de las secciones 1 a 3 (Entrega 01)
 
-> God node · 41 connections · `entregas/entrega-1-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
+> God node · 43 connections · `entregas/entrega-01-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
 
-**Community:** [Estándares CIS, NIST y criterios](Estándares_CIS,_NIST_y_criterios.md)
+**Community:** [Estándares, matriz y controles](Estándares,_matriz_y_controles.md)
 
 ## Connections by Relation
 
 ### cites
-- EGSI 3.0, Esquema Gubernamental de Seguridad de la Información (MINTEL-MINTEL-2024-0003) `EXTRACTED`
+- EGSI, Esquema Gubernamental de Seguridad de la Información (Acuerdo MINTEL-MINTEL-2024-0003) `EXTRACTED`
 - Verizon Data Breach Investigations Report 2025 `EXTRACTED`
 - ENISA Threat Landscape 2024 `EXTRACTED`
 - ISO/IEC 27005:2022 (gestión de riesgos de seguridad de la información) `EXTRACTED`
@@ -28,16 +28,16 @@
 - Perfiles de atacantes aplicados al caso `EXTRACTED`
 - Conceptos básicos de seguridad aplicados al caso (2.1) `EXTRACTED`
 - Plan de tratamiento por riesgo con riesgo residual estimado (R01 a R19) `EXTRACTED`
-- Tabla relacional activo-amenaza-vulnerabilidad-impacto-control-NIST CSF-origen del caso (12 activos) `EXTRACTED`
 - CIS Controls v8, grupo de implementación 1 (56 de 153 salvaguardas) `EXTRACTED`
-- Priorización de los riesgos del caso `EXTRACTED`
+- Tabla relacional activo-amenaza-vulnerabilidad-impacto-control-NIST CSF-origen del caso (12 activos) `EXTRACTED`
 - Subcategorías de NIST CSF 2.0 aplicadas al caso (GV, ID, PR, DE, RS, RC) `EXTRACTED`
+- Priorización de los riesgos del caso `EXTRACTED`
 - Cláusulas de ISO/IEC 27001:2022 aplicadas al SGSI del caso (4.1 a 10.2) `EXTRACTED`
+- Controles de ISO/IEC 27002:2022 asignados al caso `EXTRACTED`
 - Pendientes de verificación de la Entrega 01 `EXTRACTED`
 - Conjunto mínimo de ocho políticas internas propuestas `EXTRACTED`
 - Clasificación CID del caso en escala de 1 a 3 `EXTRACTED`
 - Escenario de escritorio: plano documental y plano técnico simulado `EXTRACTED`
-- Controles de ISO/IEC 27002:2022 asignados al caso `EXTRACTED`
 
 ### follows
 - Convención de etiquetas de datos: público verificado, generado, mixto y juicio del analista `EXTRACTED`
@@ -48,10 +48,12 @@
 - Actividad 1: Caracterización del entorno organizacional y activos `EXTRACTED`
 
 ### references
+- [Informe de avance 01 en formato UEA (INFORME_AVANCE_01.md)](Informe_de_avance_01_en_formato_UEA_INFORME_AVANCE_01.md.md) `EXTRACTED`
 - [Diagrama A1.5 del entorno tecnológico (PNG)](Diagrama_A1.5_del_entorno_tecnológico_PNG.md) `EXTRACTED`
 - Gobernación de la Provincia de Napo `EXTRACTED`
 - Registro de procedencia de datos de la Entrega 01 `EXTRACTED`
 - Diagrama general de la situación inicial (1.5) en Mermaid `EXTRACTED`
+- Herramientas de generación de la Entrega 01 (evidencias, informe y diapositivas) `EXTRACTED`
 - ISO/IEC 27001 `EXTRACTED`
 - ISO/IEC 27002 `EXTRACTED`
 - Marco de Ciberseguridad NIST `EXTRACTED`

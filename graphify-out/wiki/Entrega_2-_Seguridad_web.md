@@ -1,13 +1,13 @@
 # Entrega 2: Seguridad web
 
-> God node · 18 connections · `entregas/entrega-2-seguridad-web/README.md`
+> God node · 18 connections · `entregas/entrega-02-seguridad-web/README.md`
 
-**Community:** [Seguridad web y bases de datos](Seguridad_web_y_bases_de_datos.md)
+**Community:** [Bases de datos y continuidad](Bases_de_datos_y_continuidad.md)
 
 ## Connections by Relation
 
 ### contains
-- [Repositorio del proyecto de la Guía #01](Repositorio_del_proyecto_de_la_Guía__01.md) `EXTRACTED`
+- Repositorio del proyecto de la Guía #01 `EXTRACTED`
 
 ### contributes_to
 - Aplicar seguridad en el diseño de sistemas web (resultado de aprendizaje) `EXTRACTED`

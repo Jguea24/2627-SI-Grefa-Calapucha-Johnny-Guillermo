@@ -1,13 +1,13 @@
 # Entrega 4: Redes LAN/Wi-Fi y propuesta final
 
-> God node · 27 connections · `entregas/entrega-4-redes-y-propuesta-final/README.md`
+> God node · 27 connections · `entregas/entrega-04-redes-y-propuesta-final/README.md`
 
-**Community:** [Redes, presentación final y APA](Redes,_presentación_final_y_APA.md)
+**Community:** [Guía, actividades y entrega final](Guía,_actividades_y_entrega_final.md)
 
 ## Connections by Relation
 
 ### contains
-- [Repositorio del proyecto de la Guía #01](Repositorio_del_proyecto_de_la_Guía__01.md) `EXTRACTED`
+- Repositorio del proyecto de la Guía #01 `EXTRACTED`
 
 ### contributes_to
 - Evaluar amenazas y riesgos en sistemas y bases de datos (resultado de aprendizaje) `EXTRACTED`
@@ -36,8 +36,8 @@
 - Controles de seguridad de la red LAN `EXTRACTED`
 - Comparativa de configuraciones inalámbricas inseguras y seguras `EXTRACTED`
 - Topología de red LAN simulada `EXTRACTED`
-- Revisión de logs y monitoreo `EXTRACTED`
 - Informe final de la práctica `EXTRACTED`
+- Revisión de logs y monitoreo `EXTRACTED`
 - Diagrama final de la solución de seguridad `EXTRACTED`
 - Interpretación del tráfico observado `EXTRACTED`
 - Plan básico de respuesta ante incidentes `EXTRACTED`

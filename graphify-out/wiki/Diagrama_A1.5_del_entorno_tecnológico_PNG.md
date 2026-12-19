@@ -1,8 +1,8 @@
 # Diagrama A1.5 del entorno tecnológico (PNG)
 
-> God node · 19 connections · `entregas/entrega-1-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.png`
+> God node · 19 connections · `entregas/entrega-01-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.png`
 
-**Community:** [Evidencias, etiquetas y diagramas](Evidencias,_etiquetas_y_diagramas.md)
+**Community:** [Entrega 1, diagramas y rúbrica](Entrega_1,_diagramas_y_rúbrica.md)
 
 ## Connections by Relation
 
@@ -14,9 +14,9 @@
 
 ### depicts
 - Segmentación de red (VLAN) `EXTRACTED`
+- Convención de etiquetas de datos: público verificado, generado, mixto y juicio del analista `EXTRACTED`
 - Autenticación multifactor (MFA) `EXTRACTED`
 - Respaldo 3-2-1 con copia fuera de línea o inmutable `EXTRACTED`
-- Convención de etiquetas de datos: público verificado, generado, mixto y juicio del analista `EXTRACTED`
 - SIEM con Wazuh (propuesto) `EXTRACTED`
 - Antivirus o EDR `EXTRACTED`
 - Protección de equipos `EXTRACTED`

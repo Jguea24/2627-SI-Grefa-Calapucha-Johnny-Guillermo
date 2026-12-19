@@ -1,8 +1,9 @@
 # Seguridad Informática: Guía de Prácticas #01
 
-**Universidad Estatal Amazónica (UEA)**, carrera de Ingeniería en Telecomunicaciones e Informática
+**Universidad Estatal Amazónica (UEA)**, carrera de Ingeniería en Tecnología de Información
 **Asignatura:** Seguridad Informática (código UEA-L-UFPTI-015)
-**Estudiante:** Johnny Guillermo Grefa Calapucha
+**Estudiantes:** Grefa Calapucha Johnny Guillermo; Gutierres Arrobo Maria Fernanda; Toala Columba Estefany Gabriela
+**Docente:** Fernandez Sanchez Edwin Gustavo
 **Guía oficial:** [guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf](guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf)
 
 ---
@@ -14,13 +15,13 @@
 | Guía analizada | ✅ Hecho (este documento) |
 | Estructura de entregas ([entregas/](entregas/)) | ✅ Creada: 4 etapas con sus carpetas y su README. Todavía sin contenido técnico. |
 | **Organización** | ✅ **Definida:** Gobernación de Napo (caso de estudio institucional), entidad pública real de la provincia de Napo, Ecuador. Solo se usa información pública; el entorno técnico se analiza sobre una réplica simulada. |
-| Equipo de trabajo (individual o hasta 3 personas) | ⏳ Por confirmar |
-| Entrega 1: Fundamentos y riesgos | 🔄 En desarrollo: secciones 1, 2 y 3 desarrolladas en borrador, con sus evidencias. Faltan el informe en formato UEA, la presentación y el guion del video. |
+| Equipo de trabajo (individual o hasta 3 personas) | ✅ Definido: Grefa Calapucha Johnny Guillermo, Gutierres Arrobo Maria Fernanda y Toala Columba Estefany Gabriela. Docente: Fernandez Sanchez Edwin Gustavo. |
+| Entrega 1: Fundamentos y riesgos | 🔄 En desarrollo: informe (Markdown, Word y PDF), evidencias, guion y diapositivas listos. Falta grabar y subir el video. |
 | Entrega 2: Seguridad web | ⏳ Sin iniciar |
 | Entrega 3: Seguridad en bases de datos | ⏳ Sin iniciar |
 | Entrega 4: Redes LAN/Wi-Fi y propuesta final (incluye el informe final y el video de 10 a 15 minutos) | ⏳ Sin iniciar |
 
-> **Próximo paso:** revisar el borrador de las secciones 1 a 3 ([entrega 1](entregas/entrega-1-fundamentos-y-riesgos/README.md)) y pasarlo al informe de avance en formato UEA. Después, definir el escenario de aplicación web y de base de datos del caso para las entregas 2 y 3.
+> **Próximo paso:** revisar el borrador de las secciones 1 a 3 ([entrega 1](entregas/entrega-01-fundamentos-y-riesgos/README.md)) y pasarlo al informe de avance en formato UEA. Después, definir el escenario de aplicación web y de base de datos del caso para las entregas 2 y 3.
 
 ---
 
@@ -201,10 +202,10 @@ El trabajo se organiza en **4 entregas parciales e incrementales**, alineadas co
 
 | Entrega | Bloque | Actividades de la guía | Semanas (propuesta) | Carpeta |
 |---|---|---|---|---|
-| 1 | Fundamentos y riesgos | 1, 2 y 3 | 1 a 6 | [entrega-1-fundamentos-y-riesgos/](entregas/entrega-1-fundamentos-y-riesgos/README.md) |
-| 2 | Seguridad web | 4 | 7 a 9 | [entrega-2-seguridad-web/](entregas/entrega-2-seguridad-web/README.md) |
-| 3 | Seguridad en bases de datos | 5 | 10 a 11 | [entrega-3-seguridad-bases-de-datos/](entregas/entrega-3-seguridad-bases-de-datos/README.md) |
-| 4 | Redes LAN/Wi-Fi y propuesta final | 6, 7, 8 y 9 | 12 a 16 | [entrega-4-redes-y-propuesta-final/](entregas/entrega-4-redes-y-propuesta-final/README.md) |
+| 1 | Fundamentos y riesgos | 1, 2 y 3 | 1 a 6 | [entrega-01-fundamentos-y-riesgos/](entregas/entrega-01-fundamentos-y-riesgos/README.md) |
+| 2 | Seguridad web | 4 | 7 a 9 | [entrega-02-seguridad-web/](entregas/entrega-02-seguridad-web/README.md) |
+| 3 | Seguridad en bases de datos | 5 | 10 a 11 | [entrega-03-seguridad-bases-de-datos/](entregas/entrega-03-seguridad-bases-de-datos/README.md) |
+| 4 | Redes LAN/Wi-Fi y propuesta final | 6, 7, 8 y 9 | 12 a 16 | [entrega-04-redes-y-propuesta-final/](entregas/entrega-04-redes-y-propuesta-final/README.md) |
 
 El README de cada entrega detalla los subpuntos de la guía que cubre, qué va en cada carpeta, las evidencias esperadas y su lista de control.
 
@@ -213,15 +214,16 @@ El README de cada entrega detalla los subpuntos de la guía que cubre, qué va e
 ```
 guia/                                      # PDF oficial de la guía
 entregas/
-├── entrega-1-fundamentos-y-riesgos/
+├── entrega-01-fundamentos-y-riesgos/
 │   ├── README.md                          # Alcance de la entrega
 │   ├── documento/                         # Informe de avance (formato UEA)
 │   ├── presentacion/                      # Diapositivas de apoyo para exponer
 │   ├── guion-video/                       # Guion cronometrado del video
-│   └── evidencias/                        # Diagramas, matrices, scripts y capturas
-├── entrega-2-seguridad-web/               # Misma estructura
-├── entrega-3-seguridad-bases-de-datos/    # Misma estructura
-└── entrega-4-redes-y-propuesta-final/     # Misma estructura
+│   ├── evidencias/                        # Diagramas, matrices, scripts y capturas
+│   └── herramientas/                      # Scripts que regeneran evidencias, informe y diapositivas
+├── entrega-02-seguridad-web/               # Misma estructura
+├── entrega-03-seguridad-bases-de-datos/    # Misma estructura
+└── entrega-04-redes-y-propuesta-final/     # Misma estructura
 ```
 
 Las carpetas vacías llevan un archivo `.gitkeep` para que Git las registre. Se puede borrar cuando la carpeta tenga contenido.
