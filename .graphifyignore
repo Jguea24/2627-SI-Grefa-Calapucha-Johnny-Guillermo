@@ -1,0 +1,4 @@
+# Graphify: archivos que NO forman parte del conocimiento del proyecto.
+# Configuración del asistente (Claude Code). graphify-out/ se excluye automáticamente.
+CLAUDE.md
+.claude/

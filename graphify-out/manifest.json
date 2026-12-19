@@ -1,0 +1,38 @@
+{
+  "README.md": {
+    "mtime": 1797640318.9802868,
+    "seen": 1797641829.2676892,
+    "ast_hash": "9805f77c2668caec5962ac4ff2282c54",
+    "semantic_hash": "9805f77c2668caec5962ac4ff2282c54"
+  },
+  "entregas/entrega-1-fundamentos-y-riesgos/README.md": {
+    "mtime": 1797640289.5463934,
+    "seen": 1797641829.2676892,
+    "ast_hash": "f56941af9b309456c6b884db407764e4",
+    "semantic_hash": "f56941af9b309456c6b884db407764e4"
+  },
+  "entregas/entrega-2-seguridad-web/README.md": {
+    "mtime": 1797640289.6009693,
+    "seen": 1797641829.2676892,
+    "ast_hash": "2fe9a00571434290cfeeadb1fa65c760",
+    "semantic_hash": "2fe9a00571434290cfeeadb1fa65c760"
+  },
+  "entregas/entrega-3-seguridad-bases-de-datos/README.md": {
+    "mtime": 1797640289.6458051,
+    "seen": 1797641829.2676892,
+    "ast_hash": "8ca120bcaf6bea49d8db6840174cf23d",
+    "semantic_hash": "8ca120bcaf6bea49d8db6840174cf23d"
+  },
+  "entregas/entrega-4-redes-y-propuesta-final/README.md": {
+    "mtime": 1797640289.7195163,
+    "seen": 1797641829.2676892,
+    "ast_hash": "6a41539d8945efa8a7cec02828e66de4",
+    "semantic_hash": "6a41539d8945efa8a7cec02828e66de4"
+  },
+  "guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf": {
+    "mtime": 1797639832.5003521,
+    "seen": 1797641829.2676892,
+    "ast_hash": "081ae94609386aaec2832a2e6e002f77",
+    "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  }
+}

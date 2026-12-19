@@ -1,0 +1,57 @@
+# =============================================================
+# Graphify: caché y archivos temporales locales
+# -------------------------------------------------------------
+# Sí se versiona el grafo compartido: graph.json, GRAPH_REPORT.md,
+# graph.html, wiki/, manifest.json, cost.json y las etiquetas de
+# comunidades (.graphify_labels.json).
+# =============================================================
+
+# Caché local (extracción semántica, AST, sesiones de los hooks)
+graphify-out/cache/
+
+# Sidecars temporales del pipeline y marcadores propios de cada equipo
+# (.graphify_python, .graphify_root, .graphify_build_state.json, ...)
+graphify-out/.graphify_*
+# ...excepto las etiquetas de comunidades, que son conocimiento compartido
+!graphify-out/.graphify_labels.json
+!graphify-out/.graphify_labels.json.sig
+
+# Banderas de actualización y escrituras temporales
+graphify-out/needs_update
+graphify-out/.needs_update
+graphify-out/**/*.tmp
+
+# Conversiones regenerables de documentos Office a Markdown
+graphify-out/converted/
+
+# =============================================================
+# Configuración local del asistente (permisos personales)
+# =============================================================
+.claude/settings.local.json
+
+# =============================================================
+# Archivos de sistema operativo
+# =============================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# =============================================================
+# Bloqueos temporales de Office y LibreOffice (documentos abiertos)
+# =============================================================
+~$*
+.~lock.*#
