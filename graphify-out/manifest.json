@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797691523.4721575,
-    "seen": 1797692043.0857193,
-    "ast_hash": "d2767cc9093289227ca9a8b8b187790c",
+    "mtime": 1797716912.8513598,
+    "seen": 1797717023.3029163,
+    "ast_hash": "60f94e3bc66aa9696fdcf0c8fbb26313",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": "ddf6c4065d29e4565679c437d32560d5"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.md": {
-    "mtime": 1797691523.520927,
-    "seen": 1797692043.0857193,
-    "ast_hash": "3d46116c41fafe99e4824d23dc364ca8",
+    "mtime": 1797716875.6938367,
+    "seen": 1797717023.3029163,
+    "ast_hash": "c8159f4228b07f7761f3a314d7c22d4a",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_VIDEO_01.md": {
@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/armar_informe.py": {
-    "mtime": 1797691523.5331366,
-    "seen": 1797692043.0857193,
-    "ast_hash": "a4daedd500fdbc475e0f1a95e9504731",
+    "mtime": 1797716875.695343,
+    "seen": 1797717023.3029163,
+    "ast_hash": "8e2882edcb76d47d9a71a395ed118ecf",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/generar_evidencias.py": {
