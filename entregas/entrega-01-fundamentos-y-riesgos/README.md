@@ -79,7 +79,7 @@ Actividad 3 de la guía, subpuntos 3.1 a 3.4. Es el criterio de mayor peso.
 |---|---|
 | Texto del informe en formato UEA (fuente del Word): datos informativos, introducción (fundamentación teórica, antecedentes y justificación), objetivos, desarrollo, resultados, conclusiones parciales, bibliografía en APA 7 y anexos | [documento/INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) |
 | **Informe de avance en el formato oficial CPE-UEA (Word)** | [documento/INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) |
-| [documento/INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | Mismo informe en PDF, 45 páginas. Es la versión para cargar en la plataforma. |
+| [documento/INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | Mismo informe en PDF, 44 páginas. Es la versión para cargar en la plataforma. |
 | Evidencias: 3 hojas de cálculo, 3 formatos del diagrama final, 2 del inicial y el registro de procedencia | [evidencias/](evidencias/) |
 | Scripts para regenerar las evidencias y el informe | [herramientas/](herramientas/) |
 | Informe en Word y PDF | ✅ [INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) y [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf), en el formato oficial CPE-UEA |
@@ -176,7 +176,7 @@ En las diapositivas y las hojas de cálculo los símbolos se dibujan como círcu
 - [x] Datos informativos completos: integrantes, carrera, docente y periodo.
 - [x] Citas de no más de 5 años y bibliografía en APA 7.
 - [x] Todos los enlaces internos funcionan.
-- [x] Informe exportado a Word y PDF (45 páginas).
+- [x] Informe exportado a Word y PDF (44 páginas).
 - [ ] Leer el PDF completo una vez: tablas, imágenes y saltos de página.
 
 **Diapositivas y guion (criterio 5)**

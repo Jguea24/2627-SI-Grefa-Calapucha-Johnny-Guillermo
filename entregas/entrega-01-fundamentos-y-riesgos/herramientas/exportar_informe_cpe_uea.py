@@ -9,7 +9,7 @@ Qué hace:
 - Escribe cada apartado del Markdown en la celda que le corresponde (Introducción, Desarrollo o
   procedimiento, Resultados, Conclusiones, Bibliografía y Anexos) con encabezados en niveles APA 7.
 - Las tablas de 7 o más columnas (y la hoja de ruta) pasan al Anexo D, en hojas horizontales
-  después de la hoja de firmas; en el texto queda la remisión "Tabla N, Anexo D".
+  al final del informe; en el texto queda la remisión "Tabla N, Anexo D".
 - Tablas y figuras llevan el rótulo APA 7: "Tabla N" en negrita y el título en cursiva encima.
 Después se genera el PDF con herramientas/exportar_pdf.ps1.
 """
@@ -610,28 +610,17 @@ volcar(dest, analizar(secciones["Bibliografía"]), {}, biblio=True)
 
 dest = Destino(celda_de("Anexos"), ANCHO_CELDA)
 volcar(dest, analizar(secciones["Anexos"]), {3: 1})
-p = dest.par()
-formato_par(p, WD_ALIGN_PARAGRAPH.CENTER, 10, 6, siguiente=True)
-inline(p, "Anexo D. Tablas y figura ampliadas", True, False, CUERPO + 1)
-p = dest.par()
-formato_par(p, WD_ALIGN_PARAGRAPH.LEFT, 0, 6)
-inline(p, "Las tablas anchas y el diagrama se presentan en hojas horizontales, después de la hoja de firmas.")
-
-# ---------- Firmas ----------
-t_firmas = doc.tables[1]
-for celda in t_firmas.rows[1].cells:
-    par = celda.paragraphs[0]
-    texto(par, "")
-for celda, nombre in zip(t_firmas.rows[1].cells, ESTUDIANTES):
-    par = celda.paragraphs[0]
-    run = par.add_run(" " + nombre)
-    fuente_run(run, 8, False)
+# ---------- Cierre: se quita la tabla de firmas de la plantilla y queda el responsable docente ----------
+doc.tables[1]._tbl.getparent().remove(doc.tables[1]._tbl)
+parrafos = list(doc.paragraphs)
+desde = next(k for k, p in enumerate(parrafos) if p.text.startswith("Firmas de los estudiantes"))
+hasta = next(k for k, p in enumerate(parrafos) if p.text.startswith("Responsable UEA"))
+for p in parrafos[desde:hasta - 1]:   # título y líneas en blanco; queda una de separación
+    if p._p.find(qn("w:pPr") + "/" + qn("w:sectPr")) is None:
+        p._p.getparent().remove(p._p)
 for p in doc.paragraphs:
-    if p.text.startswith("Firmas de los estudiantes"):
-        p.paragraph_format.page_break_before = True   # la hoja de firmas queda completa en una página
     if p.text.startswith("Docente:"):
-        run = p.add_run(DOCENTE)
-        fuente_run(run, 10, False)
+        fuente_run(p.add_run(DOCENTE), 10, False)
 
 # ---------- Anexo D en hojas horizontales ----------
 sec_p = doc.sections[0]
