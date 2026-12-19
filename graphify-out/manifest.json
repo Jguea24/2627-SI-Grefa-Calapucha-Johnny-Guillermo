@@ -1,14 +1,14 @@
 {
   "README.md": {
-    "mtime": 1797689476.8662758,
-    "seen": 1797689583.6802866,
+    "mtime": 1797691140.4193528,
+    "seen": 1797692043.0857193,
     "ast_hash": "95d483b42896849e5b145463de3809ac",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797690684.7958434,
-    "seen": 1797690801.7149124,
-    "ast_hash": "066279cf28dadfa92906bb249d2361f0",
+    "mtime": 1797691523.4721575,
+    "seen": 1797692043.0857193,
+    "ast_hash": "d2767cc9093289227ca9a8b8b187790c",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -35,12 +35,6 @@
     "ast_hash": "081ae94609386aaec2832a2e6e002f77",
     "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
   },
-  "entregas/entrega-01-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md": {
-    "mtime": 1797685290.1764414,
-    "seen": 1797685436.5893457,
-    "ast_hash": "d61b0cf4ec1360abb8e123ebfc3e49c3",
-    "semantic_hash": "d61b0cf4ec1360abb8e123ebfc3e49c3"
-  },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.png": {
     "mtime": 1797682623.1145256,
     "seen": 1797682749.4671357,
@@ -54,10 +48,10 @@
     "semantic_hash": "c91a9f82b4e8cbfe996684826cb82571"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
-    "mtime": 1797685197.0189948,
-    "seen": 1797685436.5893457,
-    "ast_hash": "8adc08f65a68e891ec179882d8396e82",
-    "semantic_hash": "8adc08f65a68e891ec179882d8396e82"
+    "mtime": 1797691523.3343616,
+    "seen": 1797692043.0857193,
+    "ast_hash": "f15f5ade59c5cb1162f20a3b323d41d0",
+    "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
     "mtime": 1797683238.3358102,
@@ -66,63 +60,57 @@
     "semantic_hash": "ddf6c4065d29e4565679c437d32560d5"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.md": {
-    "mtime": 1797689255.9973345,
-    "seen": 1797689488.8933048,
-    "ast_hash": "36520fe846264b9ac4818dc7eed68100",
-    "semantic_hash": "36520fe846264b9ac4818dc7eed68100"
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_VIDEO_01.md": {
-    "mtime": 1797688240.8371358,
-    "seen": 1797688424.6011014,
-    "ast_hash": "9ae16cfda99de5f5f5649c901b869397",
-    "semantic_hash": "9ae16cfda99de5f5f5649c901b869397"
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/armar_informe.py": {
-    "mtime": 1797689244.994157,
-    "seen": 1797689488.89121,
-    "ast_hash": "ce1ca69544501c6dcf52ee14f6d4ac3b",
-    "semantic_hash": "ce1ca69544501c6dcf52ee14f6d4ac3b"
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/generar_evidencias.py": {
-    "mtime": 1797688192.080773,
-    "seen": 1797688424.6000967,
-    "ast_hash": "bfb0ff0e5e30ef3d07a8e2489f81fada",
-    "semantic_hash": "bfb0ff0e5e30ef3d07a8e2489f81fada"
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/generar_presentacion.js": {
-    "mtime": 1797688204.3265896,
-    "seen": 1797688424.6000967,
-    "ast_hash": "a2ebf23597b795adb20618607846c828",
-    "semantic_hash": "a2ebf23597b795adb20618607846c828"
-  },
-  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/README.md": {
-    "mtime": 1797690684.7948945,
-    "seen": 1797690801.7149124,
-    "ast_hash": "291f2b70c854c9102f932bf57b8ec04d",
+    "mtime": 1797691523.520927,
+    "seen": 1797692043.0857193,
+    "ast_hash": "3d46116c41fafe99e4824d23dc364ca8",
     "semantic_hash": ""
   },
-  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/exportar_informe_word.py": {
-    "mtime": 1797689339.3522673,
-    "seen": 1797689488.89121,
-    "ast_hash": "fa8f332e4245d6beb99697755226d4f5",
-    "semantic_hash": "fa8f332e4245d6beb99697755226d4f5"
+  "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_VIDEO_01.md": {
+    "mtime": 1797691523.351495,
+    "seen": 1797692043.0857193,
+    "ast_hash": "0b47c6aade883f4688117381583cde7d",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/armar_informe.py": {
+    "mtime": 1797691523.5331366,
+    "seen": 1797692043.0857193,
+    "ast_hash": "a4daedd500fdbc475e0f1a95e9504731",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/generar_evidencias.py": {
+    "mtime": 1797691523.4112542,
+    "seen": 1797692043.0857193,
+    "ast_hash": "a30f0b30dc2d1643b5f18707f7ded9c8",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/generar_presentacion.js": {
+    "mtime": 1797691075.8792098,
+    "seen": 1797692043.0857193,
+    "ast_hash": "4179f341e11303e00f72b2f7b7a41259",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/README.md": {
+    "mtime": 1797691523.4283113,
+    "seen": 1797692043.0857193,
+    "ast_hash": "144301fc554ca961e13079c9ec98f0b7",
+    "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/exportar_pdf.ps1": {
-    "mtime": 1797688656.1491785,
-    "seen": 1797689488.89121,
+    "mtime": 1797691075.7201247,
+    "seen": 1797692043.0857193,
     "ast_hash": "5047959e0b54e0d28dcf1956a721982b",
     "semantic_hash": "5047959e0b54e0d28dcf1956a721982b"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/exportar_informe_cpe_uea.py": {
-    "mtime": 1797690637.3527825,
-    "seen": 1797690801.7149124,
-    "ast_hash": "7d31706902777fd54adc2d9c7e72b8f6",
+    "mtime": 1797691523.389077,
+    "seen": 1797692043.0857193,
+    "ast_hash": "0c1f0c60763ea2a5c2558f014ce0910b",
     "semantic_hash": ""
   },
-  "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_CPE-UEA_01.pdf": {
-    "mtime": 1797690662.8263834,
-    "seen": 1797690801.7149124,
-    "ast_hash": "093521b6007661c6867ba0a0b4dd3b9d",
+  "entregas/entrega-01-fundamentos-y-riesgos/herramientas/desarrollo-secciones-1-3.md": {
+    "mtime": 1797691512.805853,
+    "seen": 1797692043.0857193,
+    "ast_hash": "e19b30963fcb1f474d5e89ca4b2e7812",
     "semantic_hash": ""
   }
 }

@@ -3,7 +3,7 @@
 | Campo | Detalle |
 |---|---|
 | Caso de estudio | Gobernación de Napo (caso de estudio institucional) |
-| Alcance | Datos usados en `documento/desarrollo-secciones-1-3.md` (secciones 1 a 3), en el inventario ACT-01 a ACT-25 y en el diagrama A1.5 |
+| Alcance | Datos usados en `herramientas/desarrollo-secciones-1-3.md` (secciones 1 a 3), en el inventario ACT-01 a ACT-25 y en el diagrama A1.5 |
 | Fecha de consulta de las fuentes | 18 de diciembre de 2026 |
 | Convención | 🟢 público verificado · 🟣 generado · 🟢🟣 mixto · ⚪ juicio del analista |
 

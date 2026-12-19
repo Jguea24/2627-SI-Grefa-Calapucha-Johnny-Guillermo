@@ -21,7 +21,7 @@ MD, OUT = sys.argv[1], sys.argv[2]
 FECHA = "18 de diciembre de 2026"
 CASO = "Gobernación de Napo (caso de estudio institucional)"
 ASIG = "Seguridad Informática (UEA-L-UFPTI-015), Guía de Prácticas #01, Entrega 01"
-FUENTE_MD = "documento/desarrollo-secciones-1-3.md"
+FUENTE_MD = "herramientas/desarrollo-secciones-1-3.md"
 FILAS_MATRIZ = 64  # filas 5 a 64: 60 riesgos posibles en la matriz única del proyecto
 
 # ---------- lectura del Markdown ----------

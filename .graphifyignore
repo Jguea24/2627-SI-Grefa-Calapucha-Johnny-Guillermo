@@ -3,6 +3,6 @@
 CLAUDE.md
 .claude/
 
-# Versiones derivadas del informe (Word y PDF): su contenido ya está en INFORME_AVANCE_01.md.
+# Versiones derivadas del informe (Word y PDF): su contenido ya está en fuente/INFORME_AVANCE_01.md.
 entregas/*/documento/INFORME_AVANCE_01.docx
 entregas/*/documento/INFORME_AVANCE_01.pdf

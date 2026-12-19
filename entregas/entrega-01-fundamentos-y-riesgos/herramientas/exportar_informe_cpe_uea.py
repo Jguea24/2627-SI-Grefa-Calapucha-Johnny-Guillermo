@@ -2,7 +2,7 @@
 
 Uso (desde la carpeta de la entrega):
   uv run --no-project --python 3.12 --with python-docx python herramientas/exportar_informe_cpe_uea.py \
-      "documento/Formato Informe CPE-UEA.docx" documento/INFORME_AVANCE_01.md documento/INFORME_CPE-UEA_01.docx
+      "herramientas/Formato Informe CPE-UEA.docx" documento/INFORME_AVANCE_01.md documento/INFORME_AVANCE_01.docx
 
 Qué hace:
 - Completa la portada de la plantilla (carrera, estudiantes, asignatura, fecha, práctica, título).
@@ -594,13 +594,13 @@ for celda in t_firmas.rows[1].cells:
     texto(par, "")
 for celda, nombre in zip(t_firmas.rows[1].cells, ESTUDIANTES):
     par = celda.paragraphs[0]
-    run = par.add_run(" " + nombre.title())
+    run = par.add_run(" " + nombre)
     fuente_run(run, 8, False)
 for p in doc.paragraphs:
     if p.text.startswith("Firmas de los estudiantes"):
         p.paragraph_format.page_break_before = True   # la hoja de firmas queda completa en una página
     if p.text.startswith("Docente:"):
-        run = p.add_run(DOCENTE.title())
+        run = p.add_run(DOCENTE)
         fuente_run(run, 10, False)
 
 # ---------- Anexo D en hojas horizontales ----------

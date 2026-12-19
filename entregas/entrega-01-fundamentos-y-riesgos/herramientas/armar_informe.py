@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 BASE = Path(sys.argv[1])  # carpeta de la entrega 1
-DOC = (BASE / "documento/desarrollo-secciones-1-3.md").read_text(encoding="utf-8")
+DOC = (BASE / "herramientas/desarrollo-secciones-1-3.md").read_text(encoding="utf-8")
 OUT = BASE / "documento/INFORME_AVANCE_01.md"
 
 # ---------- piezas tomadas del documento fuente ----------
@@ -200,7 +200,7 @@ ANEXOS = """## Anexos
 
 | Anexo | Descripción | Archivo | Sección |
 |---|---|---|---|
-| A.1 | Documento fuente con las secciones 1, 2 y 3 desarrolladas | [desarrollo-secciones-1-3.md](desarrollo-secciones-1-3.md) | Todas |
+| A.1 | Documento fuente con las secciones 1, 2 y 3 desarrolladas | [desarrollo-secciones-1-3.md](../herramientas/desarrollo-secciones-1-3.md) | Todas |
 | A.2 | Inventario de activos y clasificación CID, con cobertura de categorías y origen del dato | [A1.4-inventario-activos.xlsx](../evidencias/A1.4-inventario-activos.xlsx) | 1.3 y 1.4 |
 | A.3 | Diagrama del entorno con los controles propuestos (editable) | [A1.5-diagrama-entorno.drawio](../evidencias/A1.5-diagrama-entorno.drawio) | 1.5 |
 | A.4 | Diagrama del entorno con los controles propuestos (vectorial y PNG) | [A1.5-diagrama-entorno.svg](../evidencias/A1.5-diagrama-entorno.svg), [A1.5-diagrama-entorno.png](../evidencias/A1.5-diagrama-entorno.png) | 1.5 |

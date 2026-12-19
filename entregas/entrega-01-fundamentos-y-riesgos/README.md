@@ -77,13 +77,12 @@ Actividad 3 de la guía, subpuntos 3.1 a 3.4. Es el criterio de mayor peso.
 
 | Elemento | Dónde está |
 |---|---|
-| Informe en formato UEA: datos informativos, introducción (fundamentación teórica, antecedentes y justificación), objetivos, desarrollo, resultados, conclusiones parciales, bibliografía en APA 7 y anexos | [documento/INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) |
-| Documento fuente de las secciones 1 a 3 (las tablas de las hojas de cálculo salen de él) | [documento/INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) | Informe de avance en Word (con tabla de contenido). |
-| [documento/INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | Informe de avance en PDF, 58 páginas. Es la versión para cargar en la plataforma. |
-| [documento/desarrollo-secciones-1-3.md](documento/desarrollo-secciones-1-3.md) |
+| Texto del informe en formato UEA (fuente del Word): datos informativos, introducción (fundamentación teórica, antecedentes y justificación), objetivos, desarrollo, resultados, conclusiones parciales, bibliografía en APA 7 y anexos | [documento/INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) |
+| **Informe de avance en el formato oficial CPE-UEA (Word)** | [documento/INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) |
+| [documento/INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | Mismo informe en PDF, 43 páginas. Es la versión para cargar en la plataforma. |
 | Evidencias: 3 hojas de cálculo, 3 formatos del diagrama final, 2 del inicial y el registro de procedencia | [evidencias/](evidencias/) |
 | Scripts para regenerar las evidencias y el informe | [herramientas/](herramientas/) |
-| Informe en Word y PDF | ✅ [INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) y [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf), generados desde el Markdown |
+| Informe en Word y PDF | ✅ [INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) y [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf), en el formato oficial CPE-UEA |
 
 - Citas de no más de 5 años y bibliografía en APA 7. Las referencias se verificaron en fuentes públicas el 19 de diciembre de 2026.
 - El informe declara seis puntos pendientes de verificación (vigencia del organigrama, plataformas reales, medidas de protección, monto ejecutado, actualización del EGSI, y versión del EGSI y su alineación con ISO). Esa revisión corrigió un dato: el texto del Acuerdo MINTEL-MINTEL-2024-0003 no indica una «versión 3.0» del EGSI ni su alineación con ISO/IEC 27001, por lo que el informe ya no lo afirma.
@@ -119,8 +118,7 @@ El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciale
 |---|---|
 | [README.md](README.md) | Este documento: estado, rúbrica, índice, etiquetas y lista de verificación. |
 | **documento/** | |
-| [documento/INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) | Informe de avance en formato UEA. Es el entregable principal. |
-| [documento/desarrollo-secciones-1-3.md](documento/desarrollo-secciones-1-3.md) | Documento fuente de los resultados. Si cambia, hay que regenerar las evidencias y el informe. |
+| [documento/INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) y [.pdf](documento/INFORME_AVANCE_01.pdf) | Informe de avance en el formato oficial CPE-UEA. Es el entregable principal; la carpeta contiene solo estos dos archivos. |
 | **evidencias/** | |
 | [evidencias/A1.4-inventario-activos.xlsx](evidencias/A1.4-inventario-activos.xlsx) | Inventario de 25 activos, cobertura por categoría y clasificación CID con fórmulas. |
 | [evidencias/A1.5-diagrama-entorno.drawio](evidencias/A1.5-diagrama-entorno.drawio) | Diagrama del entorno con los controles propuestos, editable en diagrams.net. |
@@ -140,7 +138,6 @@ El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciale
 | [herramientas/generar_evidencias.py](herramientas/generar_evidencias.py) | Genera y verifica las tres hojas de cálculo. |
 | [herramientas/armar_informe.py](herramientas/armar_informe.py) | Arma el informe a partir del documento fuente. |
 | [herramientas/generar_presentacion.js](herramientas/generar_presentacion.js) | Genera las diapositivas a partir de los datos del caso y del guion. |
-| [herramientas/exportar_informe_word.py](herramientas/exportar_informe_word.py) | Convierte el informe en Markdown a Word. |
 | [herramientas/exportar_informe_cpe_uea.py](herramientas/exportar_informe_cpe_uea.py) | Vuelca el informe en la plantilla oficial CPE-UEA (Word y PDF). |
 | [herramientas/exportar_pdf.ps1](herramientas/exportar_pdf.ps1) | Con Microsoft Word, actualiza la tabla de contenido y exporta el PDF. |
 
@@ -179,7 +176,7 @@ En las diapositivas y las hojas de cálculo los símbolos se dibujan como círcu
 - [x] Datos informativos completos: integrantes, carrera, docente y periodo.
 - [x] Citas de no más de 5 años y bibliografía en APA 7.
 - [x] Todos los enlaces internos funcionan.
-- [x] Informe exportado a Word y PDF (58 páginas).
+- [x] Informe exportado a Word y PDF (43 páginas).
 - [ ] Leer el PDF completo una vez: tablas, imágenes y saltos de página.
 
 **Diapositivas y guion (criterio 5)**
