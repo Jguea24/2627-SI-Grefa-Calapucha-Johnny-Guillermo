@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797717509.0024352,
-    "seen": 1797717521.7248406,
-    "ast_hash": "7afeb65141fe6264704d83697ca985c4",
+    "mtime": 1797718063.0053427,
+    "seen": 1797718066.5452855,
+    "ast_hash": "47f4f37cf8ae66c9da7ba82286da72d0",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -48,9 +48,9 @@
     "semantic_hash": "c91a9f82b4e8cbfe996684826cb82571"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
-    "mtime": 1797691523.3343616,
-    "seen": 1797692043.0857193,
-    "ast_hash": "f15f5ade59c5cb1162f20a3b323d41d0",
+    "mtime": 1797717825.3870428,
+    "seen": 1797718066.5452855,
+    "ast_hash": "37696f289c36530df67da3411c4234dc",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": "ddf6c4065d29e4565679c437d32560d5"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/INFORME_AVANCE_01.md": {
-    "mtime": 1797717390.5452733,
-    "seen": 1797717426.2415645,
-    "ast_hash": "ff0509251e0fd69147fe2a4088fa11a2",
+    "mtime": 1797718026.2877703,
+    "seen": 1797718066.5452855,
+    "ast_hash": "af98acb0a071a839ca12b6f48da161d4",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/guion-video/GUION_VIDEO_01.md": {
@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/armar_informe.py": {
-    "mtime": 1797717390.5610385,
-    "seen": 1797717426.2415645,
-    "ast_hash": "07dbdbaab9703676a31ba1d36bdd3b05",
+    "mtime": 1797717825.345888,
+    "seen": 1797718066.5452855,
+    "ast_hash": "d6b123608642d84b8e76a5c99fb77a1c",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/generar_evidencias.py": {
@@ -102,15 +102,15 @@
     "semantic_hash": "5047959e0b54e0d28dcf1956a721982b"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/exportar_informe_cpe_uea.py": {
-    "mtime": 1797691523.389077,
-    "seen": 1797692043.0857193,
-    "ast_hash": "0c1f0c60763ea2a5c2558f014ce0910b",
+    "mtime": 1797717936.6684003,
+    "seen": 1797718066.5452855,
+    "ast_hash": "33e30d74560d1583ce205dca01df7c99",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/herramientas/desarrollo-secciones-1-3.md": {
-    "mtime": 1797691512.805853,
-    "seen": 1797692043.0857193,
-    "ast_hash": "e19b30963fcb1f474d5e89ca4b2e7812",
+    "mtime": 1797718025.6848578,
+    "seen": 1797718066.5452855,
+    "ast_hash": "9eb942ffb6047d9a6ab91a81994f019f",
     "semantic_hash": ""
   }
 }

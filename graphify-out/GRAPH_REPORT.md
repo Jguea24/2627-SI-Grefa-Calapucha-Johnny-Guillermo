@@ -1,17 +1,17 @@
 # Graph Report - 2627-SI-Grefa-Calapucha-Johnny-Guillermo  (2026-12-19)
 
 ## Corpus Check
-- 16 files · ~68,067 words
+- 16 files · ~69,313 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 18 file(s) not represented in the graph (top: (none) 15, .drawio 2, .pptx 1)
 
 ## Summary
-- 337 nodes · 593 edges · 13 communities (12 shown, 1 thin omitted)
+- 339 nodes · 596 edges · 13 communities (12 shown, 1 thin omitted)
 - Extraction: 97% EXTRACTED · 3% INFERRED · 0% AMBIGUOUS · INFERRED: 16 edges (avg confidence: 0.87)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6f825ff3`
+- Built from commit: `6b62a15f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -68,8 +68,8 @@ Cohesion: 0.11
 Nodes (20): Actividad 1: Caracterización del entorno organizacional y activos, Actividad 2: Fundamentos, modelos y estándares de seguridad, Actividad 8: Propuesta integral de seguridad informática, Actividad 9: Presentación final del proyecto, Clasificación de activos por confidencialidad, integridad y disponibilidad, Entorno organizacional del caso (ficticio o realista), Buenas prácticas de gestión de riesgos, Guía de Prácticas #01 de Seguridad Informática (+12 more)
 
 ### Community 1 - "Actividad 6: Seguridad en redes LAN e inalámbricas"
-Cohesion: 0.07
-Nodes (39): Controles que no existen en la situación inicial, Diagrama A1.5 del entorno tecnológico (PNG), Diagrama A1.5 del entorno tecnológico (SVG vectorial), Zona Internet y servicios externos del diagrama, Zona Sede de la Gobernación en Tena del diagrama, Zona Oficinas territoriales del diagrama, Accesos no autorizados, Actividad 6: Seguridad en redes LAN e inalámbricas (+31 more)
+Cohesion: 0.08
+Nodes (38): Controles que no existen en la situación inicial, Diagrama A1.5 del entorno tecnológico (PNG), Diagrama A1.5 del entorno tecnológico (SVG vectorial), Zona Internet y servicios externos del diagrama, Zona Sede de la Gobernación en Tena del diagrama, Zona Oficinas territoriales del diagrama, Accesos no autorizados, Actividad 6: Seguridad en redes LAN e inalámbricas (+30 more)
 
 ### Community 2 - "Entrega 4: Redes LAN/Wi-Fi y propuesta final"
 Cohesion: 0.13
@@ -77,7 +77,7 @@ Nodes (21): Entrega 4: Redes LAN/Wi-Fi y propuesta final, Actividad 7: Análisis
 
 ### Community 3 - "Entrega 3: Seguridad en bases de datos"
 Cohesion: 0.09
-Nodes (31): Entrega 3: Seguridad en bases de datos, Modelo de datos (diagrama entidad-relación), Scripts SQL de usuarios, privilegios, respaldo y restauración, Esquema de control de acceso a la base de datos, Actividad 5: Seguridad en bases de datos, Base de datos del caso, Protección de API, Auditoría de accesos (+23 more)
+Nodes (32): Entrega 3: Seguridad en bases de datos, Modelo de datos (diagrama entidad-relación), Scripts SQL de usuarios, privilegios, respaldo y restauración, Esquema de control de acceso a la base de datos, Actividad 5: Seguridad en bases de datos, Base de datos del caso, Protección de API, Auditoría de accesos (+24 more)
 
 ### Community 4 - "Diagrama general del entorno tecnológico"
 Cohesion: 0.14
@@ -101,7 +101,7 @@ Nodes (14): calcular(), celda(), encabezado(), guardar(), hoja_notas(), inyectar
 
 ### Community 12 - "exportar_informe_cpe_uea.py"
 Cohesion: 0.09
-Nodes (23): analizar(), bloques_de(), borde_inferior_celda(), bordes_tabla(), campo(), celdas(), Destino, DestinoDoc (+15 more)
+Nodes (24): analizar(), anchos_columnas(), bloques_de(), borde_inferior_celda(), bordes_tabla(), campo(), celdas(), Destino (+16 more)
 
 ### Community 13 - "generar_presentacion.js"
 Cohesion: 0.12
@@ -113,23 +113,23 @@ Nodes (22): Entrega 2: Seguridad web, Actividad 4: Seguridad para sistemas web, 
 
 ## Knowledge Gaps
 - **73 isolated node(s):** `Buenas prácticas de gestión de riesgos`, `ISO/IEC 27001`, `ISO/IEC 27002`, `Kali Linux`, `Marco de Ciberseguridad NIST` (+68 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 147 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 148 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **1 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Entrega 1: Fundamentos y riesgos` connect `Entrega 1: Fundamentos y riesgos` to `Actividad 8: Propuesta integral de seguridad informática`, `Actividad 6: Seguridad en redes LAN e inalámbricas`, `Entrega 4: Redes LAN/Wi-Fi y propuesta final`, `Entrega 3: Seguridad en bases de datos`, `Diagrama general del entorno tecnológico`, `Actividad 3: Gestión del riesgo, amenazas y vulnerabilidades`, `Entrega 2: Seguridad web`?**
-  _High betweenness centrality (0.109) - this node is a cross-community bridge._
+  _High betweenness centrality (0.108) - this node is a cross-community bridge._
 - **What connects `Buenas prácticas de gestión de riesgos`, `ISO/IEC 27001`, `ISO/IEC 27002` to the rest of the system?**
   _73 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Actividad 8: Propuesta integral de seguridad informática` be split into smaller, more focused modules?**
   _Cohesion score 0.11330049261083744 - nodes in this community are weakly interconnected._
 - **Why does `Entrega 4: Redes LAN/Wi-Fi y propuesta final` connect `Entrega 4: Redes LAN/Wi-Fi y propuesta final` to `Actividad 8: Propuesta integral de seguridad informática`, `Actividad 6: Seguridad en redes LAN e inalámbricas`, `Entrega 3: Seguridad en bases de datos`, `Diagrama general del entorno tecnológico`, `Entrega 1: Fundamentos y riesgos`, `Entrega 2: Seguridad web`?**
-  _High betweenness centrality (0.090) - this node is a cross-community bridge._
+  _High betweenness centrality (0.089) - this node is a cross-community bridge._
 - **Should `Actividad 6: Seguridad en redes LAN e inalámbricas` be split into smaller, more focused modules?**
-  _Cohesion score 0.07307692307692308 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07557354925775979 - nodes in this community are weakly interconnected._
 - **Why does `Actividad 3: Gestión del riesgo, amenazas y vulnerabilidades` connect `Actividad 3: Gestión del riesgo, amenazas y vulnerabilidades` to `Actividad 8: Propuesta integral de seguridad informática`, `Actividad 6: Seguridad en redes LAN e inalámbricas`, `Entrega 1: Fundamentos y riesgos`?**
-  _High betweenness centrality (0.065) - this node is a cross-community bridge._
+  _High betweenness centrality (0.064) - this node is a cross-community bridge._
 - **Should `Entrega 4: Redes LAN/Wi-Fi y propuesta final` be split into smaller, more focused modules?**
   _Cohesion score 0.12857142857142856 - nodes in this community are weakly interconnected._
