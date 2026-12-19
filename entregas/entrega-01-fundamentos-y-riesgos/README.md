@@ -31,7 +31,7 @@
 | 4 | [Informe y evidencias](#4-informe-y-evidencias-1-punto) | 1 | [INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) y [evidencias/](evidencias/) | ✅ |
 | 5 | [Diapositivas y guion](#5-diapositivas-y-guion-1-punto) | 1 | [presentacion/](presentacion/) y [guion-video/](guion-video/) | ✅ |
 | 6 | [Video](#6-video-1-punto) | 1 | Enlace en la sección *Video de la entrega* | ✅ |
-| 7 | [Repositorio y organización](#7-repositorio-y-organización-1-punto) | 1 | Estructura de carpetas, [herramientas/](herramientas/) y este README | 🔄 Falta el commit |
+| 7 | [Repositorio y organización](#7-repositorio-y-organización-1-punto) | 1 | Estructura de carpetas, [herramientas/](herramientas/) y este README | ✅ |
 
 ## 1. Organización, activos y diagrama inicial (2 puntos)
 
@@ -110,7 +110,7 @@ El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciale
 - Una carpeta por entrega con nombre de dos dígitos y la misma estructura: `documento/`, `presentacion/`, `guion-video/`, `evidencias/` y este `README.md`. La Entrega 01 añade `herramientas/`.
 - Los archivos derivados se pueden regenerar desde el repositorio con los scripts de [herramientas/](herramientas/); el orden está en [herramientas/README.md](herramientas/README.md).
 - Todos los enlaces internos de los README y del informe se comprobaron (128, ninguno roto).
-- Falta subir el trabajo: el informe, el guion y las diapositivas todavía no están en un commit.
+- El trabajo está versionado y subido al repositorio en GitHub.
 
 ## Índice de archivos
 
@@ -205,4 +205,4 @@ En las diapositivas y las hojas de cálculo los símbolos se dibujan como círcu
 - [x] Carpetas con nombre de dos dígitos y estructura común.
 - [x] Scripts de generación versionados en `herramientas/`.
 - [ ] Confirmar la visibilidad del repositorio (los nombres y correos de los integrantes aparecen en los archivos).
-- [ ] Commit y push al repositorio (solo cuando se pida).
+- [x] Commit y push al repositorio.
