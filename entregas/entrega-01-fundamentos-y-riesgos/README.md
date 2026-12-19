@@ -4,7 +4,7 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | 🔄 En desarrollo. Informe, evidencias, guion y diapositivas listos en borrador. Faltan grabar y subir el video. |
+| Estado | 🔄 En desarrollo. Informe, evidencias, guion, diapositivas y enlace del video listos. |
 | Caso de estudio | **Gobernación de Napo (caso de estudio institucional)**: entidad pública real de la provincia de Napo, Ecuador. Solo información pública; el entorno técnico es una réplica simulada. |
 | Integrantes | Grefa Calapucha Johnny Guillermo, Gutierres Arrobo Maria Fernanda y Toala Columba Estefany Gabriela |
 | Docente | Fernandez Sanchez Edwin Gustavo |
@@ -16,7 +16,7 @@
 
 | Dato | Valor |
 |---|---|
-| Enlace | [PEGAR ENLACE] |
+| Enlace | [Ver el video de la entrega](https://ueaeduec.sharepoint.com/:v:/r/sites/ReunionesPersonales_ki7lyr/_layouts/15/stream.aspx?id=%2Fsites%2FReunionesPersonales_ki7lyr%2FDocumentos%20compartidos%2FClases%20reservado%2FRecordings%2FSI_PRACTICA_1_AVANCE-20261219_161404-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&share=cQoWvi3wN8WERZwiKS0MRJsFEgUC0NNrdLQ-XdVopFsVDRYB_g) |
 | Duración prevista | 5 min 45 s (10 láminas narradas, de 30 a 35 s cada una) |
 | Guion y diapositivas | [guion-video/GUION_VIDEO_01.md](guion-video/GUION_VIDEO_01.md) y [presentacion/PRESENTACION_01.pptx](presentacion/PRESENTACION_01.pptx) |
 | Permisos | La guía pide que el enlace tenga los permisos de acceso habilitados. Compruébelo abriéndolo en una ventana de incógnito. |
@@ -30,7 +30,7 @@
 | 3 | [Matriz y priorización de riesgos](#3-matriz-y-priorización-de-riesgos-3-puntos) | 3 | Informe, sección 3; `A3.3` | ✅ |
 | 4 | [Informe y evidencias](#4-informe-y-evidencias-1-punto) | 1 | [INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) y [evidencias/](evidencias/) | ✅ |
 | 5 | [Diapositivas y guion](#5-diapositivas-y-guion-1-punto) | 1 | [presentacion/](presentacion/) y [guion-video/](guion-video/) | ✅ |
-| 6 | [Video](#6-video-1-punto) | 1 | Enlace en la sección *Video de la entrega* | ⏳ Por grabar |
+| 6 | [Video](#6-video-1-punto) | 1 | Enlace en la sección *Video de la entrega* | ✅ |
 | 7 | [Repositorio y organización](#7-repositorio-y-organización-1-punto) | 1 | Estructura de carpetas, [herramientas/](herramientas/) y este README | 🔄 Falta el commit |
 
 ## 1. Organización, activos y diagrama inicial (2 puntos)
@@ -101,9 +101,9 @@ El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciale
 
 | Requisito | Estado |
 |---|---|
-| Duración de 5 a 7 minutos | ⏳ Por grabar (el guion está calculado para 5 min 45 s) |
+| Duración de 5 a 7 minutos | ⏳ Video grabado; falta comprobar su duración (el guion está calculado para 5 min 45 s) |
 | Explica el caso, un riesgo prioritario y su tratamiento | ✅ Cubierto por el guion |
-| Enlace con permisos de acceso | ⏳ [PEGAR ENLACE] |
+| Enlace con permisos de acceso | ✅ [Ver el video de la entrega](https://ueaeduec.sharepoint.com/:v:/r/sites/ReunionesPersonales_ki7lyr/_layouts/15/stream.aspx?id=%2Fsites%2FReunionesPersonales_ki7lyr%2FDocumentos%20compartidos%2FClases%20reservado%2FRecordings%2FSI_PRACTICA_1_AVANCE-20261219_161404-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&share=cQoWvi3wN8WERZwiKS0MRJsFEgUC0NNrdLQ-XdVopFsVDRYB_g) (falta comprobar que el docente puede abrirlo) |
 
 ## 7. Repositorio y organización (1 punto)
 
@@ -188,7 +188,7 @@ En las diapositivas y las hojas de cálculo los símbolos se dibujan como círcu
 **Video (criterio 6)**
 
 - [ ] Video grabado con la duración de 5 a 7 minutos.
-- [ ] Video subido y [PEGAR ENLACE] reemplazado en este README y en el informe.
+- [x] Video subido y enlace puesto en este README y en el informe.
 - [ ] Enlace abierto en una ventana de incógnito para comprobar que tiene permisos de acceso.
 - [ ] En el video no aparecen contraseñas, correos personales ni sistemas reales.
 
