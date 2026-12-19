@@ -1,0 +1,62 @@
+# Desarrollo de las secciones 1 a 3 (Entrega 01)
+
+> God node · 41 connections · `entregas/entrega-1-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
+
+**Community:** [Estándares y evidencias](Estándares_y_evidencias.md)
+
+## Connections by Relation
+
+### cites
+- EGSI 3.0, Esquema Gubernamental de Seguridad de la Información (MINTEL-MINTEL-2024-0003) `EXTRACTED`
+- Verizon Data Breach Investigations Report 2025 `EXTRACTED`
+- ENISA Threat Landscape 2024 `EXTRACTED`
+- Distributivo de personal, LOTAIP b2 (GPN, 2026a) `EXTRACTED`
+- Formulario de rendición de cuentas 2025 (GPN, 2026b) `EXTRACTED`
+- Informe narrativo de rendición de cuentas 2025 (GPN, 2026c) `EXTRACTED`
+- Portal institucional, objetivos, valores y organigrama de la Gobernación (GPN, s. f.) `EXTRACTED`
+- Presupuesto de la institución, LOTAIP g (GPN, 2026d) `EXTRACTED`
+- ISO/IEC 27005:2022 (gestión de riesgos de seguridad de la información) `EXTRACTED`
+- Ley Orgánica de Protección de Datos Personales (LOPDP, 2021) `EXTRACTED`
+
+### contains
+- [Matriz de riesgos A3.3 del caso (19 riesgos)](Matriz_de_riesgos_A3.3_del_caso_19_riesgos.md) `EXTRACTED`
+- [Entrega 1: Fundamentos y riesgos](Entrega_1-_Fundamentos_y_riesgos.md) `EXTRACTED`
+- [Inventario de 25 activos de información del caso (ACT-01 a ACT-25)](Inventario_de_25_activos_de_información_del_caso_ACT-01_a_ACT-25.md) `EXTRACTED`
+- Diez medidas de seguridad física y lógica del caso (M01 a M10) `EXTRACTED`
+- Amenazas internas y externas del caso (T01 a T12) `EXTRACTED`
+- Justificación de controles prioritarios para los riesgos críticos R01 a R06 `EXTRACTED`
+- Perfiles de atacantes aplicados al caso `EXTRACTED`
+- Conceptos básicos de seguridad aplicados al caso (2.1) `EXTRACTED`
+- Plan de tratamiento por riesgo con riesgo residual estimado (R01 a R19) `EXTRACTED`
+- Tabla relacional activo-amenaza-vulnerabilidad-impacto-control-NIST CSF-origen del caso (12 activos) `EXTRACTED`
+- CIS Controls v8, grupo de implementación 1 (56 de 153 salvaguardas) `EXTRACTED`
+- Subcategorías de NIST CSF 2.0 aplicadas al caso (GV, ID, PR, DE, RS, RC) `EXTRACTED`
+- Cláusulas de ISO/IEC 27001:2022 aplicadas al SGSI del caso (4.1 a 10.2) `EXTRACTED`
+- Pendientes de verificación de la Entrega 01 `EXTRACTED`
+- Conjunto mínimo de ocho políticas internas propuestas `EXTRACTED`
+- Clasificación CID del caso en escala de 1 a 3 `EXTRACTED`
+- Escenario de escritorio: plano documental y plano técnico simulado `EXTRACTED`
+- Controles de ISO/IEC 27002:2022 asignados al caso `EXTRACTED`
+- Priorización de los riesgos del caso `EXTRACTED`
+
+### follows
+- Convención de etiquetas de datos: público verificado, generado, mixto y juicio del analista `EXTRACTED`
+
+### implements
+- [Actividad 2: Fundamentos, modelos y estándares de seguridad](Actividad_2-_Fundamentos,_modelos_y_estándares_de_seguridad.md) `EXTRACTED`
+- Actividad 3: Gestión del riesgo, amenazas y vulnerabilidades `EXTRACTED`
+- Actividad 1: Caracterización del entorno organizacional y activos `EXTRACTED`
+
+### references
+- [Diagrama A1.5 del entorno tecnológico (PNG)](Diagrama_A1.5_del_entorno_tecnológico_PNG.md) `EXTRACTED`
+- Gobernación de la Provincia de Napo `EXTRACTED`
+- Registro de procedencia de datos de la Entrega 01 `EXTRACTED`
+- Diagrama general de la situación inicial (1.5) en Mermaid `EXTRACTED`
+- ISO/IEC 27001 `EXTRACTED`
+- ISO/IEC 27002 `EXTRACTED`
+- Marco de Ciberseguridad NIST `EXTRACTED`
+- Sección Desarrollo `EXTRACTED`
+
+---
+
+*Part of the graphify knowledge wiki. See [index](index.md) to navigate.*

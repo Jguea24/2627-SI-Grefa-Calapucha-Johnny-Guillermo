@@ -13,14 +13,14 @@
 |---|---|
 | Guía analizada | ✅ Hecho (este documento) |
 | Estructura de entregas ([entregas/](entregas/)) | ✅ Creada: 4 etapas con sus carpetas y su README. Todavía sin contenido técnico. |
-| **Organización (empresa real o ficticia)** | ⏳ **Sin definir.** Todavía no se ha elegido la organización con la que se trabajará. Todas las actividades dependen de esta decisión. |
+| **Organización** | ✅ **Definida:** Gobernación de Napo (caso de estudio institucional), entidad pública real de la provincia de Napo, Ecuador. Solo se usa información pública; el entorno técnico se analiza sobre una réplica simulada. |
 | Equipo de trabajo (individual o hasta 3 personas) | ⏳ Por confirmar |
-| Entrega 1: Fundamentos y riesgos | ⏳ Sin iniciar (bloqueada hasta definir la organización) |
+| Entrega 1: Fundamentos y riesgos | 🔄 En desarrollo: secciones 1, 2 y 3 desarrolladas en borrador, con sus evidencias. Faltan el informe en formato UEA, la presentación y el guion del video. |
 | Entrega 2: Seguridad web | ⏳ Sin iniciar |
 | Entrega 3: Seguridad en bases de datos | ⏳ Sin iniciar |
 | Entrega 4: Redes LAN/Wi-Fi y propuesta final (incluye el informe final y el video de 10 a 15 minutos) | ⏳ Sin iniciar |
 
-> **Próximo paso:** elegir la organización (real o ficticia) y el escenario de aplicación web y de base de datos que la acompañarán.
+> **Próximo paso:** revisar el borrador de las secciones 1 a 3 ([entrega 1](entregas/entrega-1-fundamentos-y-riesgos/README.md)) y pasarlo al informe de avance en formato UEA. Después, definir el escenario de aplicación web y de base de datos del caso para las entregas 2 y 3.
 
 ---
 
@@ -180,7 +180,7 @@ La guía solo fija que las actividades van de la semana 1 a la 15 y la entrega e
 
 | Semanas | Entrega | Fase | Actividades | Hito |
 |---|---|---|---|---|
-| 1 a 2 | 1 | Definición del caso | Elegir la organización (**pendiente**), actividad 1 completa | Ficha, inventario de activos y diagrama inicial |
+| 1 a 2 | 1 | Definición del caso | Organización elegida: Gobernación de Napo (caso de estudio institucional); actividad 1 completa | Ficha, inventario de activos y diagrama inicial |
 | 3 a 4 | 1 | Fundamentos | Actividad 2 | Tabla activo-amenaza-control y relación con ISO y NIST |
 | 5 a 6 | 1 | Riesgos | Actividad 3 | Matriz de riesgos priorizada. **Cierre de la entrega 1** |
 | 7 a 9 | 2 | Web | Actividad 4 (preparar el laboratorio Juice Shop o DVWA y ZAP) | Análisis OWASP con capturas. **Cierre de la entrega 2** |
@@ -237,7 +237,7 @@ Las carpetas vacías llevan un archivo `.gitkeep` para que Git las registre. Se 
 
 ## 9. Decisiones pendientes
 
-1. **Organización:** ¿empresa real o ficticia? ¿De qué sector? *(Sin definir)*
+1. **Organización:** ✅ resuelta. Gobernación de Napo (caso de estudio institucional), entidad pública real; solo información pública y una réplica simulada de su entorno técnico.
 2. **Equipo:** ¿trabajo individual o grupal (máximo 3)?
 3. **Aplicación web del caso** (portal, tienda, citas, etc.) y **motor de base de datos**.
 4. **Simulador de red** (se recomienda Cisco Packet Tracer por su facilidad).

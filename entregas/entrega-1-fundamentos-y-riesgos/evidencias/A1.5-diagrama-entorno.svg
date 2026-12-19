@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="flecha" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4A5568"/></marker><marker id="flecha-roja" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C53030"/></marker></defs>
+<rect width="1600" height="1120" fill="#FFFFFF"/>
+<rect x="20" y="80" width="1560" height="212" rx="12" fill="#EEF3F9" stroke="#A0AEC0" stroke-width="1.2"/>
+<text x="32" y="100.0" font-size="14" fill="#2D3748" text-anchor="start" dominant-baseline="central" font-weight="700">Internet y servicios externos</text>
+<rect x="20" y="310" width="1100" height="640" rx="12" fill="#F6F6F2" stroke="#A0AEC0" stroke-width="1.2"/>
+<text x="32" y="330.0" font-size="14" fill="#2D3748" text-anchor="start" dominant-baseline="central" font-weight="700">Sede de la Gobernación, Tena 🟢 · red de la réplica 🟣</text>
+<rect x="1140" y="310" width="440" height="640" rx="12" fill="#F7F2EA" stroke="#A0AEC0" stroke-width="1.2"/>
+<text x="1152" y="330.0" font-size="14" fill="#2D3748" text-anchor="start" dominant-baseline="central" font-weight="700">Oficinas territoriales 🟢</text>
+<rect x="40" y="580" width="500" height="190" rx="8" fill="#FFFFFF" stroke="#718096" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="50" y="597.0" font-size="12" fill="#4A5568" text-anchor="start" dominant-baseline="central" font-weight="700">Cuarto de servidores 🟣 · VLAN de servidores (propuesta)</text>
+<rect x="580" y="580" width="520" height="190" rx="8" fill="#FFFFFF" stroke="#718096" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="590" y="597.0" font-size="12" fill="#4A5568" text-anchor="start" dominant-baseline="central" font-weight="700">Áreas administrativas 🟢 · VLAN administrativa (propuesta)</text>
+<rect x="40" y="790" width="500" height="150" rx="8" fill="#FFFFFF" stroke="#718096" stroke-width="1.3" stroke-dasharray="6 4"/>
+<text x="50" y="807.0" font-size="12" fill="#4A5568" text-anchor="start" dominant-baseline="central" font-weight="700">Intendencia General de Policía 🟢 · VLAN propia (propuesta)</text>
+<rect x="580" y="790" width="520" height="150" rx="8" fill="#FFFFFF" stroke="#A0AEC0" stroke-width="1.2"/>
+<text x="590" y="807.0" font-size="12" fill="#4A5568" text-anchor="start" dominant-baseline="central" font-weight="700">Red inalámbrica (ACT-21) 🟣</text>
+<polyline points="228,178 352,178" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="528,172 640,172" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="440,138 440,104 1075,104 1075,126" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="440,138 440,104 1410,104 1410,126" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="1475,218 1475,240" fill="none" stroke="#C53030" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="7 4"/>
+<polyline points="440,226 440,350" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="440,410 440,470" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="570,498 640,498" fill="none" stroke="#C53030" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="7 4"/>
+<polyline points="840,498 860,498" fill="none" stroke="#C53030" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="7 4"/>
+<polyline points="570,380 1130,380 1130,571 1160,571" fill="none" stroke="#C53030" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="7 4"/>
+<polyline points="400,526 400,580" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="560,526 560,550 700,550 700,580" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="560,526 560,851 540,851" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="560,526 560,851 600,851" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="830,851 850,851" fill="none" stroke="#C53030" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="7 4"/>
+<polyline points="365,647 385,647" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="130,679 130,702" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#flecha)"/>
+<polyline points="205,730 240,730" fill="none" stroke="#C53030" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="7 4" marker-end="url(#flecha-roja)"/>
+<polyline points="1255,426 1255,456" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="1465,426 1465,456" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="1255,512 1255,546" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="1465,512 1465,546" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<polyline points="1360,596 1360,626" fill="none" stroke="#C53030" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="7 4"/>
+<polyline points="1560,571 1570,571 1570,104 440,104 440,138" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<rect x="48" y="140" width="180" height="76" rx="6" fill="#E8EEF6" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="138.0" y="163.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Ciudadanía 🟢</text>
+<text x="138.0" y="178.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">usuarios externos de</text>
+<text x="138.0" y="193.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">5 cantones y 20 parroquias</text>
+<path d="M385.0,149.0 C341.0,149.0 330.0,182.0 365.2,188.6 C330.0,203.1 369.6,234.8 398.2,221.6 C418.0,248.0 484.0,248.0 506.0,221.6 C550.0,221.6 550.0,195.2 522.5,182.0 C550.0,155.6 506.0,129.2 467.5,142.4 C440.0,122.6 396.0,122.6 385.0,149.0 Z" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.6"/>
+<text x="440.0" y="182.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Internet</text>
+<rect x="640" y="126" width="240" height="92" rx="6" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.4"/>
+<text x="760.0" y="157.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Portal web institucional</text>
+<text x="760.0" y="172.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-09) 🟢🟣</text>
+<text x="760.0" y="187.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">alojamiento externo 🟣</text>
+<rect x="910" y="126" width="330" height="92" rx="6" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.4"/>
+<text x="1075.0" y="157.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Plataformas del Estado (ACT-10, ACT-11) 🟢</text>
+<text x="1075.0" y="172.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">SITMINT · Quipux · Registro Social</text>
+<text x="1075.0" y="187.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">Compras Públicas · Firma Electrónica</text>
+<rect x="1270" y="126" width="280" height="92" rx="6" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.4"/>
+<text x="1410.0" y="157.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Correo y almacenamiento</text>
+<text x="1410.0" y="172.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">en la nube (ACT-25) 🟢🟣</text>
+<text x="1410.0" y="187.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">plataforma supuesta 🟣</text>
+<rect x="1400" y="240" width="150" height="36" rx="6" fill="#FFFFFF" stroke="#C53030" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="1475.0" y="258.0" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central" font-weight="700">MFA (propuesto)</text>
+<rect x="310" y="350" width="260" height="60" rx="6" fill="#FFF1F0" stroke="#C53030" stroke-width="2.0"/>
+<text x="440.0" y="372.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Firewall perimetral con UTM</text>
+<text x="440.0" y="387.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-22) 🟣 · control existente</text>
+<rect x="310" y="470" width="260" height="56" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="440.0" y="483.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Switch núcleo (ACT-20) 🟣</text>
+<text x="440.0" y="498.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">LAN plana, sin segmentación</text>
+<text x="440.0" y="513.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(situación actual)</text>
+<rect x="640" y="470" width="200" height="56" rx="6" fill="#FFFFFF" stroke="#C53030" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="740.0" y="490.5" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central" font-weight="700">SIEM con Wazuh</text>
+<text x="740.0" y="505.5" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central">(propuesto)</text>
+<rect x="860" y="470" width="230" height="56" rx="6" fill="#FFFFFF" stroke="#C53030" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="975.0" y="490.5" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central" font-weight="700">Consola EDR (propuesta)</text>
+<text x="975.0" y="505.5" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central">sustituye al antivirus tradicional</text>
+<rect x="55" y="615" width="150" height="64" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="130.0" y="632.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Servidor de</text>
+<text x="130.0" y="647.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">directorio y archivos</text>
+<text x="130.0" y="662.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-04, ACT-12) 🟣</text>
+<rect x="220" y="615" width="145" height="64" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="292.5" y="632.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Servidor de</text>
+<text x="292.5" y="647.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">aplicaciones</text>
+<text x="292.5" y="662.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-05) 🟣</text>
+<path d="M385,614 A70.0,10 0 0,1 525,614 L525,684 A70.0,10 0 0,1 385,684 Z" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.4"/><path d="M385,614 A70.0,10 0 0,0 525,614" fill="none" stroke="#2B6CB0" stroke-width="1.4"/>
+<text x="455.0" y="631.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">BD de atenciones</text>
+<text x="455.0" y="646.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">y medidas de</text>
+<text x="455.0" y="661.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">protección</text>
+<text x="455.0" y="676.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-07) 🟢🟣</text>
+<rect x="55" y="702" width="150" height="56" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="130.0" y="715.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">NAS de respaldo</text>
+<text x="130.0" y="730.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-06) 🟣</text>
+<text x="130.0" y="745.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">copias diarias</text>
+<rect x="240" y="702" width="285" height="56" rx="6" fill="#FFFFFF" stroke="#C53030" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="382.5" y="722.5" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central" font-weight="700">Copia externa cifrada e inmutable,</text>
+<text x="382.5" y="737.5" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central">fuera de la sede (propuesta, 3-2-1)</text>
+<rect x="600" y="612" width="150" height="58" rx="6" fill="#E8EEF6" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="675.0" y="633.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Despacho de la</text>
+<text x="675.0" y="648.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">Gobernación 🟢</text>
+<rect x="765" y="612" width="315" height="74" rx="6" fill="#E8EEF6" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="922.5" y="626.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Unidades de apoyo 🟢</text>
+<text x="922.5" y="641.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">Asesoría Jurídica · Talento Humano</text>
+<text x="922.5" y="656.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">Planificación · Administrativa Financiera</text>
+<text x="922.5" y="671.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">Comunicación Social · TI</text>
+<rect x="600" y="700" width="250" height="58" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="725.0" y="714.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Estaciones de trabajo</text>
+<text x="725.0" y="729.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-01) e impresoras (ACT-03) 🟣</text>
+<text x="725.0" y="744.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">antivirus tradicional</text>
+<rect x="865" y="700" width="215" height="58" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="972.5" y="721.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Certificados de firma</text>
+<text x="972.5" y="736.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">electrónica (ACT-13) 🟢🟣</text>
+<rect x="55" y="822" width="220" height="52" rx="6" fill="#E8EEF6" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="165.0" y="840.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Intendencia y Subintendencia</text>
+<text x="165.0" y="855.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">General de Policía 🟢</text>
+<rect x="290" y="822" width="235" height="52" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="407.5" y="840.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Registros de permisos y</text>
+<text x="407.5" y="855.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">eventos (ACT-08) 🟢🟣</text>
+<rect x="55" y="884" width="470" height="44" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="290.0" y="906.0" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Información de seguridad ciudadana y operativos (ACT-15) 🟢</text>
+<rect x="600" y="822" width="230" height="58" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="715.0" y="843.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">AP Wi-Fi institucional 🟣</text>
+<text x="715.0" y="858.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">WPA2 con clave compartida</text>
+<rect x="850" y="822" width="230" height="58" rx="6" fill="#FFFFFF" stroke="#C53030" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="965.0" y="843.5" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central" font-weight="700">Wi-Fi de invitados aislada</text>
+<text x="965.0" y="858.5" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central">en VLAN propia (propuesta)</text>
+<rect x="1160" y="346" width="400" height="80" rx="6" fill="#E8EEF6" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="1360.0" y="363.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Jefaturas Políticas, Tenencias Políticas y</text>
+<text x="1360.0" y="378.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">Comisarías Nacionales 🟢</text>
+<text x="1360.0" y="393.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">puestos en el distributivo: 5 jefes políticos,</text>
+<text x="1360.0" y="408.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">20 tenientes políticos y 5 comisarios 🟢</text>
+<rect x="1160" y="456" width="190" height="56" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="1255.0" y="476.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Equipos de oficina</text>
+<text x="1255.0" y="491.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-02) 🟢🟣</text>
+<rect x="1370" y="456" width="190" height="56" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="1465.0" y="476.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Teléfonos móviles</text>
+<text x="1465.0" y="491.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">(ACT-24) 🟣</text>
+<rect x="1160" y="546" width="400" height="50" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="1360.0" y="563.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Internet comercial o móvil (ACT-23) 🟢🟣</text>
+<text x="1360.0" y="578.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">sin VPN hacia la sede (situación actual)</text>
+<rect x="1160" y="626" width="400" height="44" rx="6" fill="#FFFFFF" stroke="#C53030" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="1360.0" y="648.0" font-size="12" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central" font-weight="700">UPS y enlace móvil de respaldo (propuestos)</text>
+<rect x="1160" y="700" width="400" height="56" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="1360.0" y="720.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central" font-weight="700">Expedientes de medidas administrativas de</text>
+<text x="1360.0" y="735.5" font-size="12" fill="#1A202C" text-anchor="middle" dominant-baseline="central">protección (ACT-14) 🟢 · tenencias y comisarías</text>
+<text x="30" y="33.0" font-size="22" fill="#1A202C" text-anchor="start" dominant-baseline="central" font-weight="700">Diagrama general del entorno tecnológico · Gobernación de Napo (caso de estudio institucional)</text>
+<text x="30" y="59.0" font-size="13" fill="#4A5568" text-anchor="start" dominant-baseline="central">Réplica simulada 🟣 para la Entrega 01: entorno actual y, con borde rojo discontinuo, los controles y segmentos propuestos.</text>
+<text x="284.0" y="154.0" font-size="11" fill="#4A5568" text-anchor="middle" dominant-baseline="central">trámites y</text>
+<text x="284.0" y="168.0" font-size="11" fill="#4A5568" text-anchor="middle" dominant-baseline="central">consultas</text>
+<text x="448" y="301.0" font-size="11" fill="#4A5568" text-anchor="start" dominant-baseline="central">enlace de fibra · ISP local 🟣</text>
+<text x="850.0" y="370.0" font-size="11" fill="#9B2C2C" text-anchor="middle" dominant-baseline="central">VPN cifrada sede–territorio (propuesta)</text>
+<text x="600" y="908.0" font-size="11" fill="#4A5568" text-anchor="start" dominant-baseline="central">Conectan: portátiles y teléfonos del personal (ACT-24) 🟣 y visitantes</text>
+<text x="1360.0" y="789.0" font-size="11" fill="#4A5568" text-anchor="middle" dominant-baseline="central">Atención presencial a la ciudadanía en cantones</text>
+<text x="1360.0" y="803.0" font-size="11" fill="#4A5568" text-anchor="middle" dominant-baseline="central">y parroquias rurales 🟢</text>
+<rect x="20" y="966" width="1560" height="140" rx="10" fill="#FFFFFF" stroke="#A0AEC0" stroke-width="1.2"/>
+<text x="36" y="988.0" font-size="13" fill="#2D3748" text-anchor="start" dominant-baseline="central" font-weight="700">Convenciones</text>
+<rect x="36" y="1003" width="44" height="26" rx="6" fill="#FFFFFF" stroke="#4A5568" stroke-width="1.3"/>
+<text x="90" y="1016.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">Elemento existente en la réplica 🟣</text>
+<rect x="330" y="1003" width="44" height="26" rx="6" fill="#FFF1F0" stroke="#C53030" stroke-width="2.0"/>
+<text x="384" y="1016.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">Control de seguridad existente</text>
+<rect x="620" y="1003" width="44" height="26" rx="6" fill="#FFFFFF" stroke="#C53030" stroke-width="1.6" stroke-dasharray="7 4"/>
+<text x="674" y="1016.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">Control o segmento propuesto ⚪</text>
+<rect x="910" y="1003" width="44" height="26" rx="6" fill="#E8EEF6" stroke="#4A6FA5" stroke-width="1.3"/>
+<text x="964" y="1016.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">Usuarios y áreas de la organización</text>
+<path d="M1200,1010 A20.0,10 0 0,1 1240,1010 L1240,1022 A20.0,10 0 0,1 1200,1022 Z" fill="#FFFFFF" stroke="#2B6CB0" stroke-width="1.4"/><path d="M1200,1010 A20.0,10 0 0,0 1240,1010" fill="none" stroke="#2B6CB0" stroke-width="1.4"/>
+<text x="1254" y="1016.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">Base de datos</text>
+<polyline points="36,1050 80,1050" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter"/>
+<text x="90" y="1050.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">Conexión existente</text>
+<polyline points="330,1050 374,1050" fill="none" stroke="#C53030" stroke-width="1.6" stroke-linejoin="miter" stroke-dasharray="7 4"/>
+<text x="384" y="1050.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">Conexión o flujo propuesto</text>
+<polyline points="620,1050 664,1050" fill="none" stroke="#4A5568" stroke-width="1.6" stroke-linejoin="miter" marker-end="url(#flecha)"/>
+<text x="674" y="1050.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">Flujo de copias de respaldo</text>
+<text x="910" y="1050.0" font-size="12" fill="#1A202C" text-anchor="start" dominant-baseline="central">🟢 Público verificado  ·  🟣 Generado  ·  🟢🟣 Mixto  ·  ⚪ Juicio del analista (propuestas)</text>
+<text x="36" y="1082.0" font-size="12" fill="#4A5568" text-anchor="start" dominant-baseline="central" font-style="italic">Réplica simulada con fines académicos 🟣: no representa la infraestructura real de la Gobernación de Napo, que no es pública. Los códigos ACT-01 a ACT-25 remiten al inventario de activos de la sección 1.3.</text>
+</svg>

@@ -1,32 +1,33 @@
 # Actividad 2: Fundamentos, modelos y estándares de seguridad
 
-> God node · 17 connections · `guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf`
+> God node · 18 connections · `guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf`
 
-**Community:** [Fundamentos, estándares y propuesta integral](Fundamentos,_estándares_y_propuesta_integral.md)
+**Community:** [Conceptos, CID y método de riesgo](Conceptos,_CID_y_método_de_riesgo.md)
 
 ## Connections by Relation
 
 ### contains
-- [Guía de Prácticas #01 de Seguridad Informática](Guía_de_Prácticas__01_de_Seguridad_Informática.md) `EXTRACTED`
+- Guía de Prácticas #01 de Seguridad Informática `EXTRACTED`
 - Medidas de seguridad física y lógica `EXTRACTED`
 - Tabla activo-amenaza-vulnerabilidad-impacto-control `EXTRACTED`
 
 ### implements
+- [Desarrollo de las secciones 1 a 3 (Entrega 01)](Desarrollo_de_las_secciones_1_a_3_Entrega_01.md) `EXTRACTED`
 - [Entrega 1: Fundamentos y riesgos](Entrega_1-_Fundamentos_y_riesgos.md) `EXTRACTED`
 
 ### references
 - Confidencialidad `EXTRACTED`
+- Continuidad de servicios `EXTRACTED`
 - Disponibilidad `EXTRACTED`
 - Integridad `EXTRACTED`
+- ISO/IEC 27001 `EXTRACTED`
+- ISO/IEC 27002 `EXTRACTED`
 - Autenticación `EXTRACTED`
-- Continuidad de servicios `EXTRACTED`
+- Marco de Ciberseguridad NIST `EXTRACTED`
+- No repudio `EXTRACTED`
 - Trazabilidad `EXTRACTED`
 - Autorización `EXTRACTED`
 - Buenas prácticas de gestión de riesgos `EXTRACTED`
-- ISO/IEC 27001 `EXTRACTED`
-- ISO/IEC 27002 `EXTRACTED`
-- Marco de Ciberseguridad NIST `EXTRACTED`
-- No repudio `EXTRACTED`
 - Políticas internas de la organización `EXTRACTED`
 
 ---

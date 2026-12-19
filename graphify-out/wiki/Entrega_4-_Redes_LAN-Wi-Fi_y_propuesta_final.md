@@ -2,7 +2,7 @@
 
 > God node · 27 connections · `entregas/entrega-4-redes-y-propuesta-final/README.md`
 
-**Community:** [Plan de entregas y estado](Plan_de_entregas_y_estado.md)
+**Community:** [Plan de entregas y escenario](Plan_de_entregas_y_escenario.md)
 
 ## Connections by Relation
 
@@ -18,14 +18,14 @@
 ### depends_on
 - [Entrega 1: Fundamentos y riesgos](Entrega_1-_Fundamentos_y_riesgos.md) `EXTRACTED`
 - [Entrega 2: Seguridad web](Entrega_2-_Seguridad_web.md) `EXTRACTED`
-- [Entrega 3: Seguridad en bases de datos](Entrega_3-_Seguridad_en_bases_de_datos.md) `EXTRACTED`
+- Entrega 3: Seguridad en bases de datos `EXTRACTED`
 
 ### follows
 - Estructura común de cada entrega `EXTRACTED`
 
 ### implements
 - [Actividad 8: Propuesta integral de seguridad informática](Actividad_8-_Propuesta_integral_de_seguridad_informática.md) `EXTRACTED`
-- [Actividad 6: Seguridad en redes LAN e inalámbricas](Actividad_6-_Seguridad_en_redes_LAN_e_inalámbricas.md) `EXTRACTED`
+- Actividad 6: Seguridad en redes LAN e inalámbricas `EXTRACTED`
 - Actividad 7: Análisis de tráfico, monitoreo y evidencias técnicas `EXTRACTED`
 - Actividad 9: Presentación final del proyecto `EXTRACTED`
 

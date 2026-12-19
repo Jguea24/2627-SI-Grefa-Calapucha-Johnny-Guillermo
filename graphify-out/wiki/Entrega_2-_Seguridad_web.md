@@ -2,7 +2,7 @@
 
 > God node · 18 connections · `entregas/entrega-2-seguridad-web/README.md`
 
-**Community:** [Plan de entregas y estado](Plan_de_entregas_y_estado.md)
+**Community:** [Plan de entregas y escenario](Plan_de_entregas_y_escenario.md)
 
 ## Connections by Relation
 
@@ -13,9 +13,9 @@
 - Aplicar seguridad en el diseño de sistemas web (resultado de aprendizaje) `EXTRACTED`
 
 ### depends_on
-- [Entrega 4: Redes LAN/Wi-Fi y propuesta final](Entrega_4-_Redes_LAN-Wi-Fi_y_propuesta_final.md) `EXTRACTED`
 - [Entrega 1: Fundamentos y riesgos](Entrega_1-_Fundamentos_y_riesgos.md) `EXTRACTED`
-- [Entrega 3: Seguridad en bases de datos](Entrega_3-_Seguridad_en_bases_de_datos.md) `EXTRACTED`
+- [Entrega 4: Redes LAN/Wi-Fi y propuesta final](Entrega_4-_Redes_LAN-Wi-Fi_y_propuesta_final.md) `EXTRACTED`
+- Entrega 3: Seguridad en bases de datos `EXTRACTED`
 - Aplicación web y motor de base de datos: por decidir `EXTRACTED`
 - Laboratorio web: por decidir `EXTRACTED`
 

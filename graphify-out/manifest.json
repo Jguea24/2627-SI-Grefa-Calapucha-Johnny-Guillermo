@@ -1,15 +1,15 @@
 {
   "README.md": {
-    "mtime": 1797640318.9802868,
-    "seen": 1797641829.2676892,
-    "ast_hash": "9805f77c2668caec5962ac4ff2282c54",
-    "semantic_hash": "9805f77c2668caec5962ac4ff2282c54"
+    "mtime": 1797646162.8749373,
+    "seen": 1797646654.0733325,
+    "ast_hash": "9020963d57a6cc0ad4e512d6f6028c36",
+    "semantic_hash": "9020963d57a6cc0ad4e512d6f6028c36"
   },
   "entregas/entrega-1-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797640289.5463934,
-    "seen": 1797641829.2676892,
-    "ast_hash": "f56941af9b309456c6b884db407764e4",
-    "semantic_hash": "f56941af9b309456c6b884db407764e4"
+    "mtime": 1797684478.0851216,
+    "seen": 1797684510.0092204,
+    "ast_hash": "bc8f244d8a07b8d18155a51ce499c58f",
+    "semantic_hash": "bc8f244d8a07b8d18155a51ce499c58f"
   },
   "entregas/entrega-2-seguridad-web/README.md": {
     "mtime": 1797640289.6009693,
@@ -34,5 +34,35 @@
     "seen": 1797641829.2676892,
     "ast_hash": "081ae94609386aaec2832a2e6e002f77",
     "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  },
+  "entregas/entrega-1-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md": {
+    "mtime": 1797684416.9652123,
+    "seen": 1797684510.0092204,
+    "ast_hash": "fa83344533ba9ea60af5866bcaf1c568",
+    "semantic_hash": "fa83344533ba9ea60af5866bcaf1c568"
+  },
+  "entregas/entrega-1-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.png": {
+    "mtime": 1797682623.1145256,
+    "seen": 1797682749.4671357,
+    "ast_hash": "27d873d260acbe6e001f2cc6d7b1ad21",
+    "semantic_hash": "27d873d260acbe6e001f2cc6d7b1ad21"
+  },
+  "entregas/entrega-1-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.svg": {
+    "mtime": 1797682620.5544255,
+    "seen": 1797682749.4671357,
+    "ast_hash": "c91a9f82b4e8cbfe996684826cb82571",
+    "semantic_hash": "c91a9f82b4e8cbfe996684826cb82571"
+  },
+  "entregas/entrega-1-fundamentos-y-riesgos/evidencias/05_registro_procedencia_datos.md": {
+    "mtime": 1797684477.8199015,
+    "seen": 1797684510.0092204,
+    "ast_hash": "33865195c0c13e55e46331544be6f68a",
+    "semantic_hash": "33865195c0c13e55e46331544be6f68a"
+  },
+  "entregas/entrega-1-fundamentos-y-riesgos/evidencias/03_diagrama_general_entorno_inicial.md": {
+    "mtime": 1797683238.3358102,
+    "seen": 1797683274.6142201,
+    "ast_hash": "ddf6c4065d29e4565679c437d32560d5",
+    "semantic_hash": "ddf6c4065d29e4565679c437d32560d5"
   }
 }
