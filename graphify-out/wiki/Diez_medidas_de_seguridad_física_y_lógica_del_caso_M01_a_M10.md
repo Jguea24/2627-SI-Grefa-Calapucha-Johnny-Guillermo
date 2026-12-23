@@ -1,8 +1,8 @@
 # Diez medidas de seguridad física y lógica del caso (M01 a M10)
 
-> God node · 20 connections · `entregas/entrega-01-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
+> God node · 20 connections · `entregas/entrega-01-fundamentos-y-riesgos/herramientas/desarrollo-secciones-1-3.md`
 
-**Community:** [Medidas y riesgos altos](Medidas_y_riesgos_altos.md)
+**Community:** [Controles, amenazas y riesgos altos](Controles,_amenazas_y_riesgos_altos.md)
 
 ## Connections by Relation
 

@@ -16,7 +16,7 @@
 
 | Dato | Valor |
 |---|---|
-| Enlace | [Ver el video de la entrega](https://ueaeduec.sharepoint.com/:v:/r/sites/ReunionesPersonales_ki7lyr/_layouts/15/stream.aspx?id=%2Fsites%2FReunionesPersonales_ki7lyr%2FDocumentos%20compartidos%2FClases%20reservado%2FRecordings%2FSI_PRACTICA_1_AVANCE-20261219_161404-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&share=cQoWvi3wN8WERZwiKS0MRJsFEgUC0NNrdLQ-XdVopFsVDRYB_g) |
+| Enlace | [Ver el video de la entrega](https://ueaeduec-my.sharepoint.com/:v:/r/personal/jg_grefac_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjg_grefac_uea_edu_ec%2FDocuments%2FSI_PRACTICA_1_AVANCE.mp4&share=cQrGysM6rc7BQIGhCD0016XCEgUDi4vTMdayWv8n0cytz_dlPQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | Duración prevista | 5 min 45 s (10 láminas narradas, de 30 a 35 s cada una) |
 | Guion y diapositivas | [guion-video/GUION_VIDEO_01.md](guion-video/GUION_VIDEO_01.md) y [presentacion/PRESENTACION_01.pptx](presentacion/PRESENTACION_01.pptx) |
 | Permisos | La guía pide que el enlace tenga los permisos de acceso habilitados. Compruébelo abriéndolo en una ventana de incógnito. |
@@ -103,7 +103,7 @@ El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciale
 |---|---|
 | Duración de 5 a 7 minutos | ⏳ Video grabado; falta comprobar su duración (el guion está calculado para 5 min 45 s) |
 | Explica el caso, un riesgo prioritario y su tratamiento | ✅ Cubierto por el guion |
-| Enlace con permisos de acceso | ✅ [Ver el video de la entrega](https://ueaeduec.sharepoint.com/:v:/r/sites/ReunionesPersonales_ki7lyr/_layouts/15/stream.aspx?id=%2Fsites%2FReunionesPersonales_ki7lyr%2FDocumentos%20compartidos%2FClases%20reservado%2FRecordings%2FSI_PRACTICA_1_AVANCE-20261219_161404-Grabaci%C3%B3n%20de%20la%20reuni%C3%B3n.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&share=cQoWvi3wN8WERZwiKS0MRJsFEgUC0NNrdLQ-XdVopFsVDRYB_g) (falta comprobar que el docente puede abrirlo) |
+| Enlace con permisos de acceso | ✅ [Ver el video de la entrega](https://ueaeduec-my.sharepoint.com/:v:/r/personal/jg_grefac_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjg_grefac_uea_edu_ec%2FDocuments%2FSI_PRACTICA_1_AVANCE.mp4&share=cQrGysM6rc7BQIGhCD0016XCEgUDi4vTMdayWv8n0cytz_dlPQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) (falta comprobar que el docente puede abrirlo) |
 
 ## 7. Repositorio y organización (1 punto)
 

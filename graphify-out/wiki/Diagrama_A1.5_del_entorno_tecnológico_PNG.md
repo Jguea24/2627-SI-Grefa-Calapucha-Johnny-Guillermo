@@ -2,7 +2,7 @@
 
 > God node · 19 connections · `entregas/entrega-01-fundamentos-y-riesgos/evidencias/A1.5-diagrama-entorno.png`
 
-**Community:** [Entrega 1, diagramas y rúbrica](Entrega_1,_diagramas_y_rúbrica.md)
+**Community:** [Informe, diagramas y procedencia de datos](Informe,_diagramas_y_procedencia_de_datos.md)
 
 ## Connections by Relation
 

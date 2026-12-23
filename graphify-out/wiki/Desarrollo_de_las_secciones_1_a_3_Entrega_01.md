@@ -1,8 +1,8 @@
 # Desarrollo de las secciones 1 a 3 (Entrega 01)
 
-> God node · 43 connections · `entregas/entrega-01-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
+> God node · 46 connections · `entregas/entrega-01-fundamentos-y-riesgos/herramientas/desarrollo-secciones-1-3.md`
 
-**Community:** [Estándares, matriz y controles](Estándares,_matriz_y_controles.md)
+**Community:** [Estándares, verificaciones y fuentes](Estándares,_verificaciones_y_fuentes.md)
 
 ## Connections by Relation
 
@@ -10,11 +10,11 @@
 - EGSI, Esquema Gubernamental de Seguridad de la Información (Acuerdo MINTEL-MINTEL-2024-0003) `EXTRACTED`
 - Verizon Data Breach Investigations Report 2025 `EXTRACTED`
 - ENISA Threat Landscape 2024 `EXTRACTED`
+- Portal institucional, objetivos, valores y organigrama de la Gobernación (GPN, s. f.) `EXTRACTED`
 - ISO/IEC 27005:2022 (gestión de riesgos de seguridad de la información) `EXTRACTED`
 - Distributivo de personal, LOTAIP b2 (GPN, 2026a) `EXTRACTED`
 - Formulario de rendición de cuentas 2025 (GPN, 2026b) `EXTRACTED`
 - Informe narrativo de rendición de cuentas 2025 (GPN, 2026c) `EXTRACTED`
-- Portal institucional, objetivos, valores y organigrama de la Gobernación (GPN, s. f.) `EXTRACTED`
 - Presupuesto de la institución, LOTAIP g (GPN, 2026d) `EXTRACTED`
 - Ley Orgánica de Protección de Datos Personales (LOPDP, 2021) `EXTRACTED`
 
@@ -34,30 +34,33 @@
 - Priorización de los riesgos del caso `EXTRACTED`
 - Cláusulas de ISO/IEC 27001:2022 aplicadas al SGSI del caso (4.1 a 10.2) `EXTRACTED`
 - Controles de ISO/IEC 27002:2022 asignados al caso `EXTRACTED`
-- Pendientes de verificación de la Entrega 01 `EXTRACTED`
+- Limitaciones del trabajo de la Entrega 01 `EXTRACTED`
 - Conjunto mínimo de ocho políticas internas propuestas `EXTRACTED`
 - Clasificación CID del caso en escala de 1 a 3 `EXTRACTED`
 - Escenario de escritorio: plano documental y plano técnico simulado `EXTRACTED`
+- Justificación de la probabilidad y el impacto de los 19 riesgos (juicio del analista) `EXTRACTED`
 
 ### follows
 - Convención de etiquetas de datos: público verificado, generado, mixto y juicio del analista `EXTRACTED`
 
 ### implements
-- Actividad 2: Fundamentos, modelos y estándares de seguridad `EXTRACTED`
+- [Actividad 2: Fundamentos, modelos y estándares de seguridad](Actividad_2-_Fundamentos,_modelos_y_estándares_de_seguridad.md) `EXTRACTED`
 - Actividad 3: Gestión del riesgo, amenazas y vulnerabilidades `EXTRACTED`
 - Actividad 1: Caracterización del entorno organizacional y activos `EXTRACTED`
 
 ### references
 - [Informe de avance 01 en formato UEA (INFORME_AVANCE_01.md)](Informe_de_avance_01_en_formato_UEA_INFORME_AVANCE_01.md.md) `EXTRACTED`
 - [Diagrama A1.5 del entorno tecnológico (PNG)](Diagrama_A1.5_del_entorno_tecnológico_PNG.md) `EXTRACTED`
-- Gobernación de la Provincia de Napo `EXTRACTED`
 - Registro de procedencia de datos de la Entrega 01 `EXTRACTED`
+- Gobernación de la Provincia de Napo `EXTRACTED`
 - Diagrama general de la situación inicial (1.5) en Mermaid `EXTRACTED`
 - Herramientas de generación de la Entrega 01 (evidencias, informe y diapositivas) `EXTRACTED`
 - ISO/IEC 27001 `EXTRACTED`
 - ISO/IEC 27002 `EXTRACTED`
 - Marco de Ciberseguridad NIST `EXTRACTED`
 - Sección Desarrollo `EXTRACTED`
+- Acuerdo Ministerial Nro. 155 (Ministerio de Gobierno, 2024): estructura organizacional de las gobernaciones `EXTRACTED`
+- Acuerdo MINTEL-MINTEL-2026-0008: reforma del EGSI (Registro Oficial Séptimo Suplemento 399, 28 de octubre de 2026) `EXTRACTED`
 
 ---
 

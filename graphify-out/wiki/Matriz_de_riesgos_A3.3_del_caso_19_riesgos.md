@@ -1,8 +1,8 @@
 # Matriz de riesgos A3.3 del caso (19 riesgos)
 
-> God node · 37 connections · `entregas/entrega-01-fundamentos-y-riesgos/documento/desarrollo-secciones-1-3.md`
+> God node · 38 connections · `entregas/entrega-01-fundamentos-y-riesgos/herramientas/desarrollo-secciones-1-3.md`
 
-**Community:** [Priorización y riesgos críticos](Priorización_y_riesgos_críticos.md)
+**Community:** [Matriz, riesgos y tratamiento](Matriz,_riesgos_y_tratamiento.md)
 
 ## Connections by Relation
 
@@ -48,6 +48,7 @@
 - Rúbrica de la Entrega 01 (10 puntos): organización 2, estándares 1, matriz 3, informe 1, diapositivas y guion 1, video 1 y repositorio 1 `EXTRACTED`
 - Priorización de los riesgos del caso `EXTRACTED`
 - Cláusulas de ISO/IEC 27001:2022 aplicadas al SGSI del caso (4.1 a 10.2) `EXTRACTED`
+- Justificación de la probabilidad y el impacto de los 19 riesgos (juicio del analista) `EXTRACTED`
 
 ---
 

@@ -2,7 +2,7 @@
 
 > God node · 27 connections · `entregas/entrega-04-redes-y-propuesta-final/README.md`
 
-**Community:** [Guía, actividades y entrega final](Guía,_actividades_y_entrega_final.md)
+**Community:** [Entrega 4: redes y propuesta final](Entrega_4-_redes_y_propuesta_final.md)
 
 ## Connections by Relation
 
@@ -17,7 +17,7 @@
 
 ### depends_on
 - [Entrega 1: Fundamentos y riesgos](Entrega_1-_Fundamentos_y_riesgos.md) `EXTRACTED`
-- [Entrega 2: Seguridad web](Entrega_2-_Seguridad_web.md) `EXTRACTED`
+- Entrega 2: Seguridad web `EXTRACTED`
 - Entrega 3: Seguridad en bases de datos `EXTRACTED`
 
 ### follows
