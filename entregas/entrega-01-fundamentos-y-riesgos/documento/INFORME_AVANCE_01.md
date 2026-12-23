@@ -29,7 +29,7 @@ Caso de estudio: Gobernación de Napo (caso de estudio institucional)
 | Duración de la práctica | 32 horas (UEA, s. f.) |
 | Entrega que se informa | Entrega 01: fundamentos y riesgos (actividades 1, 2 y 3 de la guía) |
 | Caso de estudio | Gobernación de la Provincia de Napo, tratada como *caso de estudio institucional* |
-| Integrantes | Grefa Calapucha Johnny Guillermo; Gutierres Arrobo Maria Fernanda; Toala Columba Estefany Gabriela |
+| Integrantes | Grefa Calapucha Johnny Guillermo; Gutierres Arrobo Maria Fernanda; García Toro María Ángela |
 | Docente | Fernandez Sanchez Edwin Gustavo |
 | Periodo académico | 2026 - 2027 |
 | Fecha del informe | 19 de diciembre de 2026 |

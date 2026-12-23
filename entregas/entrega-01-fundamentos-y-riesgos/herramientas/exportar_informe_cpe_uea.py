@@ -35,7 +35,7 @@ ANCHO_ANEXO = 23.8   # cm útiles en las hojas horizontales
 ESTUDIANTES = [
     "GREFA CALAPUCHA JOHNNY GUILLERMO",
     "GUTIERRES ARROBO MARIA FERNANDA",
-    "TOALA COLUMBA ESTEFANY GABRIELA",
+    "GARCÍA TORO MARÍA ÁNGELA",
 ]
 DOCENTE = "FERNANDEZ SANCHEZ EDWIN GUSTAVO"
 CARRERA = "INGENIERÍA EN TECNOLOGÍA DE INFORMACIÓN"
@@ -677,7 +677,7 @@ for item in anexo_items:
 
 doc.core_properties.title = "Informe de prácticas: Guía de Prácticas #01, Entrega 01"
 doc.core_properties.subject = "Seguridad Informática UEA-L-UFPTI-015"
-doc.core_properties.author = "Grefa Calapucha, Gutierres Arrobo y Toala Columba"
+doc.core_properties.author = "Grefa Calapucha, Gutierres Arrobo y García Toro"
 OUT.parent.mkdir(parents=True, exist_ok=True)
 doc.save(str(OUT))
 print("escrito", OUT, "| tablas:", tabla_num, "| en anexo:", sum(1 for x in anexo_items if x[0] == "tabla"))

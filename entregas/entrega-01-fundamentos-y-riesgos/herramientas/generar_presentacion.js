@@ -105,7 +105,7 @@ function content(n, title) {
   T(s, [
     { text: "Grefa Calapucha Johnny Guillermo", options: { breakLine: true } },
     { text: "Gutierres Arrobo Maria Fernanda", options: { breakLine: true } },
-    { text: "Toala Columba Estefany Gabriela" },
+    { text: "García Toro María Ángela" },
   ], { x: 0.7, y: 3.3, w: 8.6, h: 0.8, fontSize: 15, bold: true, color: C.background1, valign: "top" });
   T(s, "Ingeniería en Tecnología de Información  ·  Docente: Fernandez Sanchez Edwin Gustavo  ·  Periodo 2026 - 2027", { x: 0.7, y: 4.2, w: 8.6, h: 0.3, fontSize: 13, color: C.background2 });
   // Leyenda de etiquetas
@@ -364,7 +364,7 @@ function content(n, title) {
   });
   T(s, [
     { text: "Gracias por su atención", options: { bold: true, color: C.accent2, fontSize: 16, breakLine: true } },
-    { text: "eg.toalac@uea.edu.ec  ·  mf.gutierresa@uea.edu.ec  ·  jg.grefac@uea.edu.ec", options: { color: C.background1, fontSize: 14 } },
+    { text: "ma.garciat@uea.edu.ec  ·  mf.gutierresa@uea.edu.ec  ·  jg.grefac@uea.edu.ec", options: { color: C.background1, fontSize: 14 } },
   ], { x: 0.5, y: 4.5, w: 9, h: 0.65, valign: "middle", paraSpaceAfter: 3 });
 }
 

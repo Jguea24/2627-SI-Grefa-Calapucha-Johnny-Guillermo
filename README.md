@@ -2,7 +2,7 @@
 
 **Universidad Estatal Amazónica (UEA)**, carrera de Ingeniería en Tecnología de Información
 **Asignatura:** Seguridad Informática (código UEA-L-UFPTI-015)
-**Estudiantes:** Grefa Calapucha Johnny Guillermo; Gutierres Arrobo Maria Fernanda; Toala Columba Estefany Gabriela
+**Estudiantes:** Grefa Calapucha Johnny Guillermo; Gutierres Arrobo Maria Fernanda; García Toro María Ángela
 **Docente:** Fernandez Sanchez Edwin Gustavo
 **Guía oficial:** [guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf](guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad_Informatica.pdf)
 
@@ -15,7 +15,7 @@
 | Guía analizada | ✅ Hecho (este documento) |
 | Estructura de entregas ([entregas/](entregas/)) | ✅ Creada: 4 etapas con sus carpetas y su README. Todavía sin contenido técnico. |
 | **Organización** | ✅ **Definida:** Gobernación de Napo (caso de estudio institucional), entidad pública real de la provincia de Napo, Ecuador. Solo se usa información pública; el entorno técnico se analiza sobre una réplica simulada. |
-| Equipo de trabajo (individual o hasta 3 personas) | ✅ Definido: Grefa Calapucha Johnny Guillermo, Gutierres Arrobo Maria Fernanda y Toala Columba Estefany Gabriela. Docente: Fernandez Sanchez Edwin Gustavo. |
+| Equipo de trabajo (individual o hasta 3 personas) | ✅ Definido: Grefa Calapucha Johnny Guillermo, Gutierres Arrobo Maria Fernanda y García Toro María Ángela. Docente: Fernandez Sanchez Edwin Gustavo. |
 | Entrega 1: Fundamentos y riesgos | ✅ Entregada: informe (Markdown, Word y PDF), evidencias, guion, diapositivas y enlace del video. |
 | Entrega 2: Seguridad web | ⏳ Sin iniciar |
 | Entrega 3: Seguridad en bases de datos | ⏳ Sin iniciar |

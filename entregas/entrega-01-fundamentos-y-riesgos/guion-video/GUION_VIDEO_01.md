@@ -64,8 +64,8 @@ Ritmo de lectura: 667 palabras en 345 segundos, unas 116 por minuto (60 a 74 pal
 | Campo | Contenido |
 |---|---|
 | **Tiempo** | 0:00 a 0:30 (30 s) |
-| **En pantalla** | Título «Gestión de riesgos de seguridad de la información: caso Gobernación de Napo». Debajo: los tres integrantes (Grefa Calapucha Johnny Guillermo, Gutierres Arrobo Maria Fernanda, Toala Columba Estefany Gabriela), carrera de Ingeniería en Tecnología de Información, docente Fernandez Sanchez Edwin Gustavo y periodo 2026 - 2027. Logotipo de la UEA solo si se tiene autorización de uso. Franja inferior con la leyenda de etiquetas 🟢 🟣 🟢🟣 ⚪. |
-| **Texto a decir** | «Buenos días. Somos Johnny Guillermo Grefa Calapucha, Maria Fernanda Gutierres Arrobo y Estefany Gabriela Toala Columba, estudiantes de la Universidad Estatal Amazónica. Presentamos la Entrega 01 de Seguridad Informática: el caso que analizamos, el riesgo más prioritario y cómo proponemos tratarlo. El trabajo es solo documental: no hicimos escaneos ni pruebas sobre sistemas reales, y todo dato supuesto está marcado como generado.» |
+| **En pantalla** | Título «Gestión de riesgos de seguridad de la información: caso Gobernación de Napo». Debajo: los tres integrantes (Grefa Calapucha Johnny Guillermo, Gutierres Arrobo Maria Fernanda, García Toro María Ángela), carrera de Ingeniería en Tecnología de Información, docente Fernandez Sanchez Edwin Gustavo y periodo 2026 - 2027. Logotipo de la UEA solo si se tiene autorización de uso. Franja inferior con la leyenda de etiquetas 🟢 🟣 🟢🟣 ⚪. |
+| **Texto a decir** | «Buenos días. Somos Johnny Guillermo Grefa Calapucha, Maria Fernanda Gutierres Arrobo y María Ángela García Toro, estudiantes de la Universidad Estatal Amazónica. Presentamos la Entrega 01 de Seguridad Informática: el caso que analizamos, el riesgo más prioritario y cómo proponemos tratarlo. El trabajo es solo documental: no hicimos escaneos ni pruebas sobre sistemas reales, y todo dato supuesto está marcado como generado.» |
 | **Referencia** | Informe: Desarrollo, «Restricciones éticas aplicadas». |
 
 ### Lámina 2. El caso: Gobernación de Napo
@@ -145,7 +145,7 @@ Ritmo de lectura: 667 palabras en 345 segundos, unas 116 por minuto (60 a 74 pal
 | Campo | Contenido |
 |---|---|
 | **Tiempo** | 5:10 a 5:45 (35 s) |
-| **En pantalla** | Comparación de dos casillas del mapa de calor: antes «P4 × I5 = 20, Crítico» y después «P2 × I4 = 8, Moderado ⚪», con una flecha. Debajo, tres conclusiones breves: «Un riesgo crítico baja a moderado con medidas de bajo costo», «Todo es documental y verificable», «Siguiente: análisis web, base de datos y redes (Entregas 2 a 4)». Cierre: «Gracias» y los datos de contacto los correos institucionales de los tres integrantes (eg.toalac@uea.edu.ec, mf.gutierresa@uea.edu.ec, jg.grefac@uea.edu.ec). |
+| **En pantalla** | Comparación de dos casillas del mapa de calor: antes «P4 × I5 = 20, Crítico» y después «P2 × I4 = 8, Moderado ⚪», con una flecha. Debajo, tres conclusiones breves: «Un riesgo crítico baja a moderado con medidas de bajo costo», «Todo es documental y verificable», «Siguiente: análisis web, base de datos y redes (Entregas 2 a 4)». Cierre: «Gracias» y los datos de contacto los correos institucionales de los tres integrantes (ma.garciat@uea.edu.ec, mf.gutierresa@uea.edu.ec, jg.grefac@uea.edu.ec). |
 | **Texto a decir** | «Con estas medidas estimamos que el riesgo baja de probabilidad cuatro a dos, y de impacto cinco a cuatro. Pasa de veinte, crítico, a ocho, moderado. Es una estimación nuestra, no una medición. La conclusión es que un riesgo crítico puede reducirse con medidas de bajo costo si se priorizan bien. En las siguientes entregas analizaremos la seguridad web, las bases de datos y las redes. Muchas gracias por su atención.» |
 | **Referencia** | Informe: sección 3.4 (plan de tratamiento con riesgo residual); Conclusiones parciales. |
 
